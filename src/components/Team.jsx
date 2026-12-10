@@ -1,13 +1,13 @@
 import { useRef, useState, useEffect } from "react"
-import num1 from '../assets/img/profile/06.jpg'
-import num2 from '../assets/img/profile/01.jpg'
-import num4 from '../assets/img/profile/03.jpg'
-import num5 from '../assets/img/profile/02.jpg'
-import num6 from '../assets/img/profile/09.jpg'
-import num7 from '../assets/img/profile/04.jpg'
-import num8 from '../assets/img/profile/08.jpg'
-import num9 from '../assets/img/profile/10.jpg'
-import num10 from '../assets/img/profile/05.jpg'
+import num1 from '../assets/img/profile/06.webp'
+import num2 from '../assets/img/profile/01.webp'
+import num4 from '../assets/img/profile/03.webp'
+import num5 from '../assets/img/profile/02.webp'
+import num6 from '../assets/img/profile/09.webp'
+import num7 from '../assets/img/profile/04.webp'
+import num8 from '../assets/img/profile/08.webp'
+import num9 from '../assets/img/profile/10.webp'
+import num10 from '../assets/img/profile/05.webp'
 
 const teamMembers = [
   { name: "คุณเนตร แก้วปัญญา แซ่กอ", img: num1, position: "Manager Develop Ai" },

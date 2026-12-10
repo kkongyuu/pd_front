@@ -1,6 +1,6 @@
 import "../components/Css/contact.css";
-import Logo from "../assets/img/logo/logo.png";
-import QrCodeLine from "../assets/img/other/qrCodeLine.png";
+import Logo from "../assets/img/logo/logo.webp";
+import QrCodeLine from "../assets/img/other/qrCodeLine.webp";
 
 function Contact() {
   return (

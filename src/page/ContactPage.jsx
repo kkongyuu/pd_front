@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import Contact from "../components/Contact";
 import "../page/Css/ContactPage.css";
-import Logo from "../assets/img/logo/logo.png";
+import Logo from "../assets/img/logo/logo.webp";
 
 const ContactPage = () => {
   const [formData, setFormData] = useState({

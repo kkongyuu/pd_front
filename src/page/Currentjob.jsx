@@ -1,12 +1,12 @@
 import React from 'react'
-import job1 from '../assets/img/01.jpg'
-import job2 from '../assets/img/02.jpg'
-import job3 from '../assets/img/03.jpg'
-import job4 from '../assets/img/04.jpg'
-import job5 from '../assets/img/05.jpg'
-import job6 from '../assets/img/06.jpg'
-import job7 from '../assets/img/07.jpg'
-import job8 from '../assets/img/08.jpg'
+import job1 from '../assets/img/01.webp'
+import job2 from '../assets/img/02.webp'
+import job3 from '../assets/img/03.webp'
+import job4 from '../assets/img/04.webp'
+import job5 from '../assets/img/05.webp'
+import job6 from '../assets/img/06.webp'
+import job7 from '../assets/img/07.webp'
+import job8 from '../assets/img/08.webp'
 
 
 const Currentjob = () => {
