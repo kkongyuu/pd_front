@@ -111,8 +111,6 @@ function Services() {
                   <img
                     src={service.img}
                     alt={service.text}
-                    width="441"
-                    height="441"
                     loading="lazy"
                     decoding="async"
                   />

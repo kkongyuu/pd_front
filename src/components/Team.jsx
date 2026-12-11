@@ -106,8 +106,6 @@ function Team() {
                   src={member.img}
                   alt={isDuplicate ? "" : member.name}
                   aria-hidden={isDuplicate ? "true" : undefined}
-                  width="469"
-                  height="281"
                   loading="lazy"
                   decoding="async"
                 />

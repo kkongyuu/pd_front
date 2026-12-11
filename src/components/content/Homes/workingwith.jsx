@@ -76,8 +76,6 @@ function WorkingWith() {
                   key={`row${rowIdx}-img${idx}`}
                   src={item.src}
                   alt={item.name}
-                  width="104"
-                  height="104"
                   loading="lazy"
                   decoding="async"
                 />
@@ -89,8 +87,6 @@ function WorkingWith() {
                   src={item.src}
                   alt=""
                   aria-hidden="true"
-                  width="104"
-                  height="104"
                   loading="lazy"
                   decoding="async"
                 />
