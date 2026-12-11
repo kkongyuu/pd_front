@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
-// หมายเหตุ: ไฟล์ logo.webp เดิมกว้าง 4000px แต่ใช้เป็นไอคอนเล็กในเมนู
-// แนะนำให้ทำสำเนาย่อ (เช่น logo-small.webp กว้าง ~128px) แล้วเปลี่ยน path ตรงนี้
+// หมายเหตุ: ไฟล์ logo.webp ถูกย่อเหลือ 530px แล้วด้วยสคริปต์ resize-all.mjs
 import Logo from "../../assets/img/logo/logo.webp";
 import "./Css/navbottom.css";
 
@@ -20,6 +19,9 @@ const Services = [
 ];
 
 const Works = [{ text: "รวมผลงาน", Link: "/performance" }];
+
+/* ซ่อนไว้ชั่วคราว: เครื่องมือการตลาด / คำแนะนำธุรกิจ / เกี่ยวกับเรา
+   (เอา comment ออกพร้อมกับ <li> ด้านล่างเมื่อต้องการแสดงอีกครั้ง)
 
 const tools = [
   { text: "Facebook Ads", Link: "" },
@@ -40,6 +42,7 @@ const about = [
   { text: "ทีมงาน", Link: "" },
   { text: "พันธกิจของเรา", Link: "" },
 ];
+*/
 
 function NavBarbottom() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -229,7 +232,7 @@ function NavBarbottom() {
             </ul>
           </li>
 
-          {/* เครื่องมือการตลาด */}
+          {/* ซ่อนไว้ชั่วคราว: เครื่องมือการตลาด
           <li
             className={`dropdown ${activeDropdown === "tools" ? "active" : ""}`}
             onClick={(e) => toggleDropdown(e, "tools")}
@@ -245,8 +248,9 @@ function NavBarbottom() {
               ))}
             </ul>
           </li>
+          */}
 
-          {/* คำแนะนำธุรกิจ */}
+          {/* ซ่อนไว้ชั่วคราว: คำแนะนำธุรกิจ
           <li
             className={`dropdown ${
               activeDropdown === "advice" ? "active" : ""
@@ -264,8 +268,9 @@ function NavBarbottom() {
               ))}
             </ul>
           </li>
+          */}
 
-          {/* เกี่ยวกับเรา */}
+          {/* ซ่อนไว้ชั่วคราว: เกี่ยวกับเรา
           <li
             className={`dropdown ${activeDropdown === "about" ? "active" : ""}`}
             onClick={(e) => toggleDropdown(e, "about")}
@@ -281,6 +286,7 @@ function NavBarbottom() {
               ))}
             </ul>
           </li>
+          */}
 
           <li>
             <Link to="/contact" onClick={closeMenu}>

@@ -44,7 +44,8 @@
 .nav-menu span {
     color: var(--primary);
     width: 100%;
-    font-family: 'Orbitron', sans-serif;
+    /* [แก้ไข] เดิม 'Orbitron' ทำให้อังกฤษกับไทยดูเป็นคนละฟอนต์ ใช้ Noto Sans Thai ทั้งสองภาษา */
+    font-family: 'Noto Sans Thai', sans-serif;
     text-decoration: none;
     border: 1px solid var(--primary);
     padding: 0.5rem 1rem;
@@ -91,7 +92,8 @@
     padding: 10px 20px;
     border: none;
     color: var(--primary);
-    font-family: 'Orbitron', sans-serif;
+    /* [แก้ไข] เดิม 'Orbitron' */
+    font-family: 'Noto Sans Thai', sans-serif;
 }
 
 .dropdown-menu a:hover {

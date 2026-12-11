@@ -1,14 +1,19 @@
-@font-face {
+/* ===== ฟอนต์ Noto Sans Thai =====
+   ย้ายไปโหลดใน <head> ของ index.html แล้ว (เร็วกว่า @import) ดูตัวอย่างที่ท้ายไฟล์นี้
+   ถ้ายังไม่ได้เพิ่ม <link> ใน index.html ให้เอา comment บรรทัดล่างออกชั่วคราว */
+/* @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"); */
+
+/* @font-face {
   font-family: 'Orbitron';
   src: url('./assets/fonts/DB_Helvethaica_X_Bd.ttf') format('truetype');
   font-weight: normal;
-}
+} */
 
-@font-face {
+/* @font-face {
   font-family: 'DB Helvethaica X';
   src: url('./assets/fonts/DB_Helvethaica_X.ttf') format('truetype');
   font-weight: 700;
-}
+} */
 
 /* @font-face {
   font-family: 'DB Helvethaica X';
@@ -16,11 +21,11 @@
   font-weight: 300;
 } */
 
-@font-face {
+/* @font-face {
   font-family: 'DB Helvethaica X';
   src: url('./assets/fonts/DB_Helvethaica_X.ttf') format('truetype');
   font-weight: 400;
-}
+} */
 
 /* @font-face {
   font-family: 'DB Helvethaica X';
@@ -56,12 +61,31 @@
   box-sizing: border-box;
 }
 
+/* [เพิ่ม] ปรับขนาดตัวอักษรทั้งเว็บให้เล็กลง
+   ทุกค่าที่เขียนเป็น rem (เช่น 3.5rem, 1.4rem) จะย่อตามสัดส่วนนี้อัตโนมัติ
+   ค่าเริ่มต้นของเบราว์เซอร์ = 100% (16px)
+   ปรับได้: 93.75% = 15px (เล็กลงนิดเดียว) | 87.5% = 14px (เล็กลงปานกลาง) | 81.25% = 13px (เล็กลงมาก)
+   หมายเหตุ: ระยะ padding/margin ที่เป็น rem จะย่อตามไปด้วย */
+html {
+  font-size: 87.5%;
+}
+
 html,
 body {
-  font-family: 'DB Helvethaica X', sans-serif;
+  /* [แก้ไข] ใช้ Noto Sans Thai เป็นหลัก ที่เหลือเป็นฟอนต์สำรอง */
+  font-family: 'Noto Sans Thai', 'DB Helvethaica X', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
   background: linear-gradient(160deg, var(--background-start), var(--background-end));
   color: var(--text);
   /* overflow-x: hidden; */
+}
+
+/* [เพิ่ม] ปุ่มและช่องกรอกข้อมูลไม่รับฟอนต์จาก body อัตโนมัติ */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }
 
 body.light-mode {
@@ -578,13 +602,13 @@ input:checked+.slider:before {
   width: 100%;
   max-width: 550px;
   /* ปรับขนาดตามต้องการ */
+  height: auto;
+  /* [แก้ไข] ให้สูงตามสัดส่วนจริง กันภาพยืดเมื่อมี width/height ใน <img> */
   border-radius: 12px;
   box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
-  object-fit: cover;
-  margin: 0 auto;
-  /* จัดรูปให้อยู่ตรงกลาง column */
+  /* [แก้ไข] รวม margin-top: 80px และจัดกลางในบรรทัดเดียว (ตัด object-fit ออก เพราะ height: auto ไม่ต้องครอป) */
+  margin: 80px auto 0;
   display: block;
-  margin-top: 80px;
 }
 
 /* CurrentJobComponent */
@@ -604,11 +628,9 @@ input:checked+.slider:before {
 .job-grid img {
   width: 100%;
   /* กว้างเต็ม container */
-  height: 100%;
-  /* กำหนดความสูงรูปตามต้องการ */
+  height: auto;
+  /* [แก้ไข] เดิม 100% ทำให้ภาพยืด ใช้ auto เพื่อคงสัดส่วนตาม width/height ใน <img> */
   border-radius: 12px;
-  object-fit: cover;
-  /* ครอบรูปเต็มพื้นที่ ไม่บิดเบี้ยว */
   box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
   display: block;
   margin-top: 80px;
@@ -729,3 +751,13 @@ body {
   background: transparent !important;
   box-shadow: none !important;
 }
+
+/* ===========================================================
+   ใส่ใน <head> ของ index.html (แทน @import ด้านบน)
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link
+     href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&family=Orbitron:wght@500&display=swap"
+     rel="stylesheet">
+   =========================================================== */

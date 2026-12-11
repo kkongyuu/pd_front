@@ -1,3 +1,6 @@
+/* navbar */
+/* [แก้ไข] เดิมเขียน //navbar ซึ่งไม่ใช่ comment ของ CSS ทำให้กฎ nav { ... } ด้านล่างถูกเบราว์เซอร์ข้ามไป */
+
 nav {
   position: sticky;
   top: 0;
@@ -32,7 +35,8 @@ nav a,
 nav strong,
 nav button {
   color: var(--primary);
-  font-family: 'Orbitron', sans-serif;
+  /* [แก้ไข] เดิม 'Orbitron' ใช้ Noto Sans Thai เพื่อให้ไทยกับอังกฤษเป็นฟอนต์เดียวกัน */
+  font-family: 'Noto Sans Thai', sans-serif;
   text-decoration: none;
   border: 1px solid var(--primary);
   padding: 0.5rem 1rem;

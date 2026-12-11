@@ -13,7 +13,8 @@
 }
 
 .Graphic-containner h1 {
-  font-size: 4.5rem;
+  font-size: 3.2rem;
+  /* เดิม 4.5rem */
   color: var(--primary);
   /* margin-bottom: 1rem; */
   text-shadow: 0 0 20px #d59f38;
@@ -21,14 +22,16 @@
 }
 
 .Graphic-containner h2 {
-  font-size: 3.5rem;
+  font-size: 2.4rem;
+  /* เดิม 3.5rem */
   color: var(--primary);
   /* margin-bottom: 1rem; */
   text-shadow: 0 0 20px #d59f38;
 }
 
 .Graphic-containner h3 {
-  font-size: 2rem;
+  font-size: 1.5rem;
+  /* เดิม 2rem */
   color: var(--primary);
   text-align: start;
   text-shadow: 0 0 20px #d59f38;
@@ -41,7 +44,8 @@
 }
 
 .Graphic-preface-text {
-  font-size: 1.4rem;
+  font-size: 1.1rem;
+  /* เดิม 1.4rem */
   opacity: 0.95;
   line-height: 1.8;
   /* เพิ่มระยะบรรทัดให้อ่านง่าย */
@@ -50,7 +54,8 @@
 }
 
 .Graphic-preface-text-frist {
-  font-size: 1.4rem;
+  font-size: 1.1rem;
+  /* เดิม 1.4rem */
   opacity: 0.95;
   text-indent: 20px;
   line-height: 1.8;
@@ -62,7 +67,8 @@
 
 .Graphic-dot-Text {
   position: relative;
-  font-size: 1.4rem;
+  font-size: 1.1rem;
+  /* เดิม 1.4rem */
   opacity: 0.95;
   line-height: 1.8;
   text-align: justify;
@@ -71,7 +77,8 @@
 }
 
 .Graphic-submain-text {
-  font-size: 2.5rem;
+  font-size: 1.9rem;
+  /* เดิม 2.5rem */
   color: var(--primary);
 
   text-shadow: 0 0 20px #d59f38;
@@ -88,7 +95,8 @@
 }
 
 .Graphic-containner-text-subtitle p {
-  font-size: 1.4rem;
+  font-size: 1.1rem;
+  /* เดิม 1.4rem */
   opacity: 0.95;
   line-height: 1.8;
   text-align: justify;
@@ -97,7 +105,8 @@
 .Graphic-preface-text-subtitle {
   padding-left: 10px;
   padding-right: 10px;
-  font-size: 1.4rem;
+  font-size: 1.1rem;
+  /* เดิม 1.4rem */
   opacity: 0.95;
   line-height: 1.8;
   text-align: justify;
@@ -120,7 +129,8 @@
 
 
 .quotation-text {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
+  /* เดิม 1.5rem */
   color: var(--primary);
   text-shadow: 0 0 20px #d59f38;
 }
@@ -134,11 +144,13 @@
   }
 
   .Graphic-containner h1 {
-    font-size: 3rem
+    font-size: 2.2rem;
+    /* เดิม 3rem */
   }
 
   .Graphic-preface-text-frist {
-    font-size: 1.1rem;
+    font-size: 0.95rem;
+    /* เดิม 1.1rem */
     line-height: 1.6;
     /* ระยะห่างระหว่างบรรทัด */
     margin-bottom: 10px;
@@ -151,11 +163,13 @@
   }
 
   .Graphic-containner h2 {
-    font-size: 2rem;
+    font-size: 1.6rem;
+    /* เดิม 2rem */
   }
 
   .Graphic-submain-text {
-    font-size: 1.97rem;
+    font-size: 1.5rem;
+    /* เดิม 1.97rem */
     line-height: 1.6;
     /* ระยะห่างระหว่างบรรทัด */
     margin-bottom: 10px;
@@ -168,11 +182,13 @@
   }
 
   .Graphic-containner h3 {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
+    /* เดิม 1.5rem */
   }
 
   .Graphic-dot-Text {
-    font-size: 1.15rem;
+    font-size: 0.95rem;
+    /* เดิม 1.15rem */
     line-height: 1.6;
     /* ระยะห่างระหว่างบรรทัด */
     /* margin-bottom: 10px; */
@@ -185,7 +201,8 @@
   }
 
   .Graphic-preface-text-subtitle p {
-    font-size: 1.1rem;
+    font-size: 1rem;
+    /* เดิม 1.1rem */
     line-height: 1.6;
     /* ระยะห่างระหว่างบรรทัด */
     /* margin-bottom: 10px; */
@@ -198,7 +215,8 @@
   }
 
   .quotation-text {
-    font-size: 1.2rem;
+    font-size: 1.05rem;
+    /* เดิม 1.2rem */
     line-height: 1.6;
     /* ระยะห่างระหว่างบรรทัด */
     margin-bottom: 10px;

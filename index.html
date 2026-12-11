@@ -19,9 +19,12 @@
     <meta property="og:url" content="https://www.pd-marketinginnovate.com/" />
     <meta property="og:image" content="https://www.pd-marketinginnovate.com/content.webp" />
 
+    <!-- ฟอนต์: รวม Noto Sans Thai + Orbitron ไว้ในคำขอเดียว (ห้ามใช้ @import ใน CSS ซ้ำ) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&family=Orbitron:wght@500&display=swap"
+        rel="stylesheet" />
 
     <script>(function (w, d, s, l, i) {
             w[l] = w[l] || []; w[l].push({
@@ -49,7 +52,8 @@
             );
         }
     </script>
-    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <!-- เพิ่ม defer: ไม่บล็อกการแสดงผล และยังเรียก googleTranslateElementInit ได้ตามเดิม -->
+    <script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 
 </html>
