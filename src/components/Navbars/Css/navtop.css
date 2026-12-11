@@ -89,3 +89,17 @@
     line-height: 1;
     font-weight: 400;
 }
+
+.nav-tel {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+    white-space: nowrap;
+    /* กันเบอร์ตัดขึ้นบรรทัดใหม่ */
+}
+
+@media (max-width: 768px) {
+    .nav-tel {
+        font-size: 14px;
+    }
+}

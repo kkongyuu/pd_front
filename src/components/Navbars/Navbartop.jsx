@@ -20,7 +20,7 @@ function NavBarTop() {
       "." + window.location.hostname.replace(/^www\./, ""),
       window.location.hostname.includes(".")
         ? window.location.hostname.substring(
-            window.location.hostname.indexOf(".")
+            window.location.hostname.indexOf("."),
           )
         : "",
     ];
@@ -66,9 +66,7 @@ function NavBarTop() {
 
       <ul>
         <li>
-          <p style={{ fontSize: "20px", fontWeight: "400" }}>
-            Tel: 098-923-2424
-          </p>
+          <p className="nav-tel">Tel: 098-923-2424</p>
         </li>
         <a
           href="https://lin.ee/WSgSvsl"
