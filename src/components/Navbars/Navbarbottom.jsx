@@ -1,5 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
+// หมายเหตุ: ไฟล์ logo.webp เดิมกว้าง 4000px แต่ใช้เป็นไอคอนเล็กในเมนู
+// แนะนำให้ทำสำเนาย่อ (เช่น logo-small.webp กว้าง ~128px) แล้วเปลี่ยน path ตรงนี้
 import Logo from "../../assets/img/logo/logo.webp";
 import "./Css/navbottom.css";
 
@@ -82,10 +84,17 @@ function NavBarbottom() {
   // แก้ไขฟังก์ชันการ Render Logo
   const renderSectionlogo = () => {
     return (
-      // เพิ่ม return ตรงนี้
       <ul className="nav-logo-section">
         <li>
-          <img src={Logo} alt="Logo" className="icon-nav" />
+          {/* alt ว่างเพราะข้อความ "PD Marketing Innovate" อยู่ข้างๆ แล้ว (กันอ่านซ้ำ) */}
+          <img
+            src={Logo}
+            alt=""
+            className="icon-nav"
+            width="64"
+            height="64"
+            decoding="async"
+          />
         </li>
         <li>
           <Link to="/" className="brand" onClick={closeMenu}>
@@ -168,8 +177,11 @@ function NavBarbottom() {
       ></div>
 
       <button
+        type="button"
         className="hamburger"
         onClick={() => setMenuOpen((prev) => !prev)}
+        aria-label={menuOpen ? "ปิดเมนู" : "เปิดเมนู"}
+        aria-expanded={menuOpen}
       >
         ☰
       </button>

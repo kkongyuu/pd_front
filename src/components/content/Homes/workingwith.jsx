@@ -19,24 +19,25 @@ import Luxu from "../../../assets/img/we_work/Luxu.webp";
 import Phu from "../../../assets/img/we_work/phu.webp";
 import WTrip from "../../../assets/img/we_work/WTrip.webp";
 
+// name ใช้เป็น alt ของรูป (แก้ชื่อให้ตรงกับชื่อลูกค้าจริงได้)
 const company = [
-  uniquecare,
-  assetelearning,
-  healthyshop,
-  bizconnect,
-  careuhome,
-  dreamLAb,
-  rmed,
-  ghealth,
-  ledream,
-  medjob,
-  pd,
-  ppdd,
-  prizemed,
-  youencare,
-  Luxu,
-  Phu,
-  WTrip,
+  { src: uniquecare, name: "Unique Care" },
+  { src: assetelearning, name: "Asset E-Learning" },
+  { src: healthyshop, name: "360 Healthy" },
+  { src: bizconnect, name: "Biz Connect" },
+  { src: careuhome, name: "Care U Home" },
+  { src: dreamLAb, name: "Dream Lab" },
+  { src: rmed, name: "R Med" },
+  { src: ghealth, name: "G Health" },
+  { src: ledream, name: "Le Dream" },
+  { src: medjob, name: "Med Job" },
+  { src: pd, name: "PD" },
+  { src: ppdd, name: "PPDD" },
+  { src: prizemed, name: "Prize Med" },
+  { src: youencare, name: "You En Care" },
+  { src: Luxu, name: "Luxu" },
+  { src: Phu, name: "Phu" },
+  { src: WTrip, name: "W Trip" },
 ];
 
 function shuffleArray(array) {
@@ -70,18 +71,28 @@ function WorkingWith() {
                 rowIdx % 2 === 0 ? "scroll-up" : "scroll-down"
               }`}
             >
-              {row.map((imgSrc, idx) => (
+              {row.map((item, idx) => (
                 <img
                   key={`row${rowIdx}-img${idx}`}
-                  src={imgSrc}
-                  alt={`company-${idx}`}
+                  src={item.src}
+                  alt={item.name}
+                  width="104"
+                  height="104"
+                  loading="lazy"
+                  decoding="async"
                 />
               ))}
-              {row.map((imgSrc, idx) => (
+              {/* ชุดที่สองไว้ทำให้แอนิเมชันวนต่อเนื่อง ซ่อนจากโปรแกรมอ่านหน้าจอ */}
+              {row.map((item, idx) => (
                 <img
                   key={`row${rowIdx}-img-duplicate${idx}`}
-                  src={imgSrc}
-                  alt={`company-${idx}`}
+                  src={item.src}
+                  alt=""
+                  aria-hidden="true"
+                  width="104"
+                  height="104"
+                  loading="lazy"
+                  decoding="async"
                 />
               ))}
             </div>

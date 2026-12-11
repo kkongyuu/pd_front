@@ -10,7 +10,15 @@ function Contact() {
         className="contact-box"
         style={{ alignItems: "center", justifyContent: "center" }}
       >
-        <img src={Logo} alt="PD Marketing Logo" className="contact-logos" />
+        <img
+          src={Logo}
+          alt="PD Marketing Logo"
+          className="contact-logos"
+          width="263"
+          height="263"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
 
       {/* ส่วนที่ 2: Location */}
@@ -53,10 +61,10 @@ function Contact() {
             <p>
               <strong>Email :</strong>{" "}
               <a
-                href="mailto: Pdmarketinginnovate@gamil.com"
+                href="mailto:Pdmarketinginnovate@gmail.com"
                 style={{ textDecoration: "none", color: "inherit" }}
               >
-                Pdmarketinginnovate@gamil.com
+                Pdmarketinginnovate@gmail.com
               </a>
             </p>
 
@@ -80,7 +88,15 @@ function Contact() {
         className="contact-box"
         style={{ alignItems: "center", justifyContent: "center" }}
       >
-        <img src={QrCodeLine} alt="Line QR Code" className="qr-code" />
+        <img
+          src={QrCodeLine}
+          alt="Line QR Code"
+          className="qr-code"
+          width="329"
+          height="329"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
     </div>
   );

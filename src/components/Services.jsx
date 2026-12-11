@@ -81,7 +81,11 @@ function Services() {
     <div className="services-section">
       <h2>บริการของเรา</h2>
       <div className="services-slider">
-        <button onClick={prevSlide} className="slider-btn prev">
+        <button
+          onClick={prevSlide}
+          className="slider-btn prev"
+          aria-label="บริการก่อนหน้า"
+        >
           <FaArrowLeft size={20} />
         </button>
 
@@ -100,25 +104,34 @@ function Services() {
               const match = service.text.match(/^(.*?)\s*\((.*?)\)$/);
               const thaiText = match ? match[1] : service.text;
               const engText = match ? match[2] : "";
+
+              // เนื้อหาในการ์ด (รูป + ชื่อบริการ) ใช้ร่วมกันทั้งแบบมีลิงก์และไม่มีลิงก์
+              const slideContent = (
+                <>
+                  <img
+                    src={service.img}
+                    alt={service.text}
+                    width="441"
+                    height="441"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div className="service-title">
+                    <div className="thai-text">{thaiText}</div>
+                    {engText && <div className="eng-text">{engText}</div>}
+                  </div>
+                </>
+              );
+
               return (
                 <div className="slide-item" key={idx}>
                   <div className="service-card">
                     {service.link ? (
                       <Link to={service.link} className="slider-link">
-                        <img src={service.img} alt={service.text} />
-                        <div className="service-title">
-                          <div className="thai-text">{thaiText}</div>
-                          {engText && <div className="eng-text">{engText}</div>}
-                        </div>
+                        {slideContent}
                       </Link>
                     ) : (
-                      <div className="slider-link disabled">
-                        <img src={service.img} alt={service.text} />
-                        <div className="service-title">
-                          <div className="thai-text">{thaiText}</div>
-                          {engText && <div className="eng-text">{engText}</div>}
-                        </div>
-                      </div>
+                      <div className="slider-link disabled">{slideContent}</div>
                     )}
                   </div>
                 </div>
@@ -127,7 +140,11 @@ function Services() {
           </div>
         </div>
 
-        <button onClick={nextSlide} className="slider-btn next">
+        <button
+          onClick={nextSlide}
+          className="slider-btn next"
+          aria-label="บริการถัดไป"
+        >
           <FaArrowRight size={20} />
         </button>
       </div>

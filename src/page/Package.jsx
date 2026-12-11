@@ -14,24 +14,37 @@ import package12 from "../assets/img/package/12.webp";
 import package13 from "../assets/img/package/13.webp";
 import VideoPackage from "../components/VideoPackage";
 
+const packages = [
+  package1,
+  package2,
+  package3,
+  package4,
+  package5,
+  package6,
+  package7,
+  package8,
+  package9,
+  package10,
+  package11,
+  package12,
+  package13,
+];
+
 const Package = () => {
   return (
     <>
       <VideoPackage />
       <div className="package-grid">
-        <img src={package1} alt="แพ็คเกจ 1" />
-        <img src={package2} alt="แพ็คเกจ 2" />
-        <img src={package3} alt="แพ็คเกจ 1" />
-        <img src={package4} alt="แพ็คเกจ 2" />
-        <img src={package5} alt="แพ็คเกจ 1" />
-        <img src={package6} alt="แพ็คเกจ 2" />
-        <img src={package7} alt="แพ็คเกจ 1" />
-        <img src={package8} alt="แพ็คเกจ 2" />
-        <img src={package9} alt="แพ็คเกจ 1" />
-        <img src={package10} alt="แพ็คเกจ 2" />
-        <img src={package11} alt="แพ็คเกจ 2" />
-        <img src={package12} alt="แพ็คเกจ 2" />
-        <img src={package13} alt="แพ็คเกจ 2" />
+        {packages.map((src, index) => (
+          <img
+            key={index}
+            src={src}
+            alt={`แพ็คเกจบริการของ PD Marketing Innovate แพ็คเกจที่ ${index + 1}`}
+            loading="lazy"
+            decoding="async"
+            // TODO: ใส่ width/height ตามสัดส่วนของรูปจริง เพื่อกันหน้าเด้ง
+          />
+        ))}
       </div>
     </>
   );
