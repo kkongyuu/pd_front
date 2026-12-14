@@ -6,6 +6,8 @@ import NavBar from "./components/Navbars/NavBar";
 import Footer from "./components/Footer";
 import Banner from "./components/Banners";
 import FloatingMenu from "./components/FloatingMenu";
+import SitemapWidget from "./components/sitemap/SitemapWidget"; // ➕ ปุ่ม Sitemap ลอยมุมขวาล่าง
+import ScrollManager from "./components/sitemap/ScrollManager"; // ➕ เลื่อนไปยัง #section
 
 //page
 import Home from "./page/Home";
@@ -21,6 +23,7 @@ import Search_Engine_Optimization from "./page/Search_Engine_Contents";
 import WebSite from "./page/WebSite";
 import CRM_Systems from "./page/CRM_System";
 import Performance from "./page/performance";
+import SitemapPage from "./page/sitemap/SitemapPage"; // ➕ หน้า /sitemap
 
 const VideoTeamStructure = lazy(() => import("./page/VideoTeamStructure"));
 
@@ -93,11 +96,13 @@ function PublicLayout() {
 
       <div id="scroll-bar"></div>
       <div id="particles-js"></div>
+      <ScrollManager />
       <div className="app-wrapper">
         <Banner />
         <NavBar />
 
         <FloatingMenu />
+        {/* <SitemapWidget /> */}
         <div className="main-content">
           <Routes>
             <Route path="/" element={<Home />} />
@@ -107,10 +112,7 @@ function PublicLayout() {
             <Route path="/marketing" element={<Marketing />} />
             <Route path="/advertising" element={<Advertising_screen />} />
             <Route path="/graphics" element={<Graphics />} />
-            <Route
-              path="/content_marketing"
-              element={<Contents_Marketing />}
-            />
+            <Route path="/content_marketing" element={<Contents_Marketing />} />
             <Route path="/social_media" element={<Social_Medias />} />
             <Route
               path="/search_engine"
@@ -119,6 +121,7 @@ function PublicLayout() {
             <Route path="/website" element={<WebSite />} />
             <Route path="/crm_systems" element={<CRM_Systems />} />
             <Route path="/performance" element={<Performance />} />
+            <Route path="/sitemap" element={<SitemapPage />} />
           </Routes>
         </div>
         <Footer />

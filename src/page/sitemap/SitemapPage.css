@@ -1,0 +1,79 @@
+.sitemap-page {
+  padding: 2rem 1rem 3rem;
+}
+
+.sitemap-intro {
+  max-width: 640px;
+  margin: 1rem auto 2.5rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sitemap-card {
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.sitemap-card:hover {
+  border-color: rgba(255, 204, 102, 0.5);
+  transform: translateY(-2px);
+}
+
+.sitemap-card h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--primary, #ffcc66);
+}
+
+.sitemap-en {
+  margin: 0.2rem 0 0.9rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.sitemap-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+/* !important เพราะ CSS เดิมของเว็บมีสไตล์ให้แท็ก <a> (เช่น border/padding) */
+.sitemap-card a {
+  display: block !important;
+  border: none !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.sitemap-card h2 a {
+  padding: 0 !important;
+  color: var(--primary, #ffcc66) !important;
+}
+
+.sitemap-links a {
+  padding: 0.4rem 0.5rem !important;
+  border-radius: 8px;
+  font-size: 0.85rem !important;
+}
+
+.sitemap-links a:hover {
+  background: rgba(255, 204, 102, 0.12) !important;
+  color: var(--primary, #ffcc66) !important;
+}

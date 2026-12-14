@@ -1,0 +1,209 @@
+/* เว้นระยะด้านบนเวลาเลื่อนไปยัง #section ไม่ให้ Banner/NavBar ที่ติดบนจอบังหัวข้อ
+   ⚠️ ปรับตัวเลขให้เท่ากับความสูงรวมของ Banner + NavBar */
+html {
+    scroll-padding-top: 90px;
+}
+
+/* ตัวห่อปุ่ม + กล่องเมนู วางเหนือ FloatingMenu (วงกลมสีทอง) ไม่ให้ซ้อนกัน
+   ถ้ายังชนหรือห่างเกินไป ให้ปรับ --sitemap-bottom (ตั้งที่ :root ก็ได้) */
+.sitemap-widget {
+    position: fixed;
+    right: 1rem;
+    bottom: var(--sitemap-bottom, 5.5rem);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.6rem;
+}
+
+/* !important ในไฟล์นี้ใช้เพราะ CSS เดิมของเว็บมีสไตล์ให้ ul/li/a (เช่น display, border, padding) */
+.sitemap-fab {
+    box-sizing: border-box;
+    display: inline-flex !important;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.6rem 1rem !important;
+    border: 1px solid var(--primary, #ffcc66) !important;
+    border-radius: 999px;
+    background: rgba(10, 10, 10, 0.9);
+    color: var(--primary, #ffcc66) !important;
+    font-family: inherit;
+    font-size: 0.8rem !important;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none !important;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.sitemap-fab:hover,
+.sitemap-fab[aria-expanded="true"] {
+    background: var(--primary, #ffcc66) !important;
+    color: #111 !important;
+}
+
+.sitemap-fab:active {
+    transform: scale(0.96);
+}
+
+/* ---------- กล่องเมนู ---------- */
+.sitemap-panel {
+    box-sizing: border-box;
+    width: min(300px, calc(100vw - 2rem));
+    max-height: min(70vh, 480px);
+    overflow-x: hidden !important;
+    overflow-y: auto;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    background: rgba(10, 10, 10, 0.96);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.85);
+    text-align: left;
+}
+
+.sitemap-panel *,
+.sitemap-panel *::before,
+.sitemap-panel *::after {
+    box-sizing: border-box;
+}
+
+.sitemap-panel-title {
+    display: block;
+    margin: 0 0 0.6rem !important;
+    padding: 0 0 0.4rem !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--primary, #ffcc66);
+}
+
+/* รีเซ็ตรายการทั้งหมดก่อน แล้วค่อยกำหนดรูปแบบของแต่ละชนิด */
+.sitemap-panel ul {
+    display: flex !important;
+    width: 100% !important;
+    margin: 0 0 1rem !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.sitemap-panel li {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: none !important;
+    list-style: none !important;
+}
+
+.sitemap-panel li::before,
+.sitemap-panel li::after {
+    content: none !important;
+}
+
+.sitemap-panel a {
+    text-decoration: none !important;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+/* "ในหน้านี้": ปุ่มเม็ดยา เรียงต่อกันและขึ้นบรรทัดใหม่เองเมื่อเต็มแถว */
+.sitemap-panel ul.sitemap-chips {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 0.4rem !important;
+}
+
+.sitemap-panel .sitemap-chips a {
+    display: block !important;
+    padding: 0.35rem 0.8rem !important;
+    border: 1px solid rgba(255, 204, 102, 0.35) !important;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 0.78rem !important;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.sitemap-panel .sitemap-chips a:hover {
+    border-color: var(--primary, #ffcc66) !important;
+    background: rgba(255, 204, 102, 0.14) !important;
+    color: var(--primary, #ffcc66) !important;
+}
+
+/* "บริการของเรา": รายการแนวตั้ง 1 บรรทัดต่อ 1 บริการ */
+.sitemap-panel ul.sitemap-list {
+    flex-direction: column !important;
+    gap: 0.1rem !important;
+}
+
+.sitemap-panel ul.sitemap-list li {
+    width: 100% !important;
+}
+
+.sitemap-panel .sitemap-list a {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 100% !important;
+    padding: 0.55rem 0.6rem !important;
+    border: none !important;
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 0.85rem !important;
+    line-height: 1.3;
+    white-space: normal;
+}
+
+.sitemap-panel .sitemap-list a::after {
+    content: "›" !important;
+    margin-left: 0.5rem;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 1.1rem;
+}
+
+.sitemap-panel .sitemap-list a:hover {
+    background: rgba(255, 204, 102, 0.12) !important;
+    color: var(--primary, #ffcc66) !important;
+}
+
+.sitemap-panel .sitemap-list a:hover::after {
+    color: var(--primary, #ffcc66);
+}
+
+/* ปุ่มไปหน้าแผนผังทั้งหมด */
+.sitemap-panel .sitemap-panel-all {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0.6rem 0.8rem !important;
+    border: 1px solid rgba(255, 204, 102, 0.5) !important;
+    border-radius: 10px;
+    background: rgba(255, 204, 102, 0.08);
+    color: var(--primary, #ffcc66) !important;
+    font-size: 0.82rem !important;
+    font-weight: 600;
+    text-align: center;
+}
+
+.sitemap-panel .sitemap-panel-all:hover {
+    background: var(--primary, #ffcc66) !important;
+    color: #111 !important;
+}
+
+/* ลิงก์ "แผนผังเว็บไซต์" ใน Footer */
+.footer-sitemap-link {
+    margin-left: 1rem;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-sitemap-link:hover {
+    color: var(--primary, #ffcc66);
+}
