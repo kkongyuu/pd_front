@@ -1,8 +1,6 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
+import { lazy, Suspense, useEffect } from "react";
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { useEffect } from "react";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 import NavBar from "./components/Navbars/NavBar";
 import Footer from "./components/Footer";
@@ -13,7 +11,6 @@ import FloatingMenu from "./components/FloatingMenu";
 import Home from "./page/Home";
 import Package from "./page/Package";
 import Currentjob from "./page/Currentjob";
-import Contact from "./page/ContactPage";
 import ContactPage from "./page/ContactPage";
 import Marketing from "./page/Marketing";
 import Advertising_screen from "./page/Advertising_screen";
@@ -25,7 +22,11 @@ import WebSite from "./page/WebSite";
 import CRM_Systems from "./page/CRM_System";
 import Performance from "./page/performance";
 
-function App() {
+const VideoTeamStructure = lazy(() => import("./page/VideoTeamStructure"));
+
+const INTERNAL_VIDEO_TEAM_PATH = "/internal/pd-motion-craft";
+
+function PublicLayout() {
   useEffect(() => {
     // โหลด particles.js
     const script = document.createElement("script");
@@ -78,11 +79,12 @@ function App() {
     };
     document.body.appendChild(script);
     return () => {
-      document.body.removeChild(script);
+      if (script.parentNode) {
+        script.parentNode.removeChild(script);
+      }
     };
   }, []);
 
-  // ...rest of code...
   return (
     <>
       <div id="loading-overlay">
@@ -91,39 +93,60 @@ function App() {
 
       <div id="scroll-bar"></div>
       <div id="particles-js"></div>
-      <BrowserRouter>
-        <div className="app-wrapper">
-          <Banner />
-          <NavBar />
+      <div className="app-wrapper">
+        <Banner />
+        <NavBar />
 
-          <FloatingMenu />
-          <div className="main-content">
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/package" element={<Package />} />
-              <Route path="/current" element={<Currentjob />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/marketing" element={<Marketing />} />
-              <Route path="/advertising" element={<Advertising_screen />} />
-              <Route path="/graphics" element={<Graphics />} />
-              <Route
-                path="/content_marketing"
-                element={<Contents_Marketing />}
-              />
-              <Route path="/social_media" element={<Social_Medias />} />
-              <Route
-                path="/search_engine"
-                element={<Search_Engine_Optimization />}
-              />
-              <Route path="/website" element={<WebSite />} />
-              <Route path="/crm_systems" element={<CRM_Systems />} />
-              <Route path="/performance" element={<Performance />} />
-            </Routes>
-          </div>
-          <Footer />
+        <FloatingMenu />
+        <div className="main-content">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/package" element={<Package />} />
+            <Route path="/current" element={<Currentjob />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/marketing" element={<Marketing />} />
+            <Route path="/advertising" element={<Advertising_screen />} />
+            <Route path="/graphics" element={<Graphics />} />
+            <Route
+              path="/content_marketing"
+              element={<Contents_Marketing />}
+            />
+            <Route path="/social_media" element={<Social_Medias />} />
+            <Route
+              path="/search_engine"
+              element={<Search_Engine_Optimization />}
+            />
+            <Route path="/website" element={<WebSite />} />
+            <Route path="/crm_systems" element={<CRM_Systems />} />
+            <Route path="/performance" element={<Performance />} />
+          </Routes>
         </div>
-      </BrowserRouter>
+        <Footer />
+      </div>
     </>
+  );
+}
+
+function AppContent() {
+  const { pathname } = useLocation();
+  const normalizedPath = pathname.replace(/\/+$/, "");
+
+  if (normalizedPath === INTERNAL_VIDEO_TEAM_PATH) {
+    return (
+      <Suspense fallback={null}>
+        <VideoTeamStructure />
+      </Suspense>
+    );
+  }
+
+  return <PublicLayout />;
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
   );
 }
 
