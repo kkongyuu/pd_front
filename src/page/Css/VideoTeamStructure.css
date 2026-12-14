@@ -1154,8 +1154,8 @@
        ========================================= */
     .vts-root .workflow-track {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 1rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
       position: relative;
     }
 
@@ -1666,4 +1666,38 @@
 .vts-root .vts-lightbox-caption {
   color: var(--primary);
   font-size: 0.95rem;
+}
+
+.vts-root .kpi-table-wrap {
+  margin-top: 2.5rem;
+}
+
+.vts-root .kpi-table-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.vts-root .kpi-table-heading span {
+  color: var(--primary);
+}
+
+.vts-root .kpi-target-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary-bright);
+  background: var(--primary-soft);
+  border: 1px solid var(--primary-border);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.vts-root.vts-light-mode .kpi-target-pill {
+  color: var(--primary);
 }

@@ -30,24 +30,24 @@ const TEAM_NAMES = [
 
 const MEMBER_SPECS = {
   atchara: {
-    code: "DIV 01 • EXECUTIVE CONTENT QA",
+    code: "DIV 01 • PRE-PUBLISH MARKETING & BRAND QA",
     name: "คุณอัจฉรา โคตรก่ำ",
-    role: "หัวหน้าฝ่ายตรวจสอบคุณภาพเนื้อหาและมาตรฐานแบรนด์",
+    role: "หัวหน้าฝ่ายตรวจสอบคุณภาพเนื้อหาและมาตรฐานแบรนด์ก่อนเผยแพร่ (Pre-Publish QA)",
     discipline:
-      "สายวิชา/ความเชี่ยวชาญ: นิเทศศาสตร์ การสื่อสารการตลาด และกลยุทธ์คอนเทนต์แบรนด์",
-    kpi: "ความแม่นยำของ Key Message และ Brand Voice 100%, ลดอัตราการแก้ไขงานซ้ำจากลูกค้า และรักษามาตรฐานภาษา/เนื้อหาของทุกบริษัทที่ดูแล",
+      "สายวิชา/ความเชี่ยวชาญ: การตลาด — กลยุทธ์คอนเทนต์มาร์เก็ตติ้ง การสื่อสารแบรนด์ และการตรวจความพร้อมก่อนโพสต์/ก่อนนำวิดีโอไปใช้งานจริง",
+    kpi: "ความถูกต้องของ Key Message, Brand Voice, คำโฆษณา และความพร้อมก่อนโพสต์ 100%, ลดอัตราการแก้ไขงานซ้ำจากลูกค้า และอนุมัติตรวจรับก่อนนำไปใช้งานตรงเวลาทุกชิ้นงาน",
     synergy:
-      "ตรวจรับทิศทางเนื้อหาตั้งแต่ขั้นโครงเรื่องของคุณเอกลักษณ์ และตรวจผลงานตัดต่อฉบับสมบูรณ์จากคุณภานุพงศ์ (หรือคุณนฤเบศ) คู่กับคุณฐานิตาก่อนส่งมอบลูกค้า",
+      "ตรวจรับทิศทางเนื้อหาตั้งแต่ขั้นโครงเรื่องของคุณเอกลักษณ์ และตรวจมาตรฐานคลิปฉบับสมบูรณ์จากคุณนฤเบศ (ตัดต่อหลัก) หรือคุณภานุพงศ์ (ตัดต่อรอง) ก่อนนำไปโพสต์และใช้งานจริง พร้อมรับ Insight หลังโพสต์จากคุณฐานิตามาปรับโจทย์รอบถัดไป",
   },
   thanita: {
-    code: "DIV 01 • EXECUTIVE DATA & COMMERCIAL QA",
+    code: "DIV 01 • POST-PUBLISH DATA ANALYTICS & FEEDBACK",
     name: "คุณฐานิตา กิจศิริ",
-    role: "หัวหน้าฝ่ายตรวจมาตรฐานผลงานเชิงกลยุทธ์ดิจิทัลและข้อมูล",
+    role: "หัวหน้าฝ่ายวิเคราะห์ข้อมูล สถิติหลังการโพสต์ และสรุปฟีดแบคเชิงกลยุทธ์ (Post-Publish Data & Feedback)",
     discipline:
-      "คุณวุฒิสายวิชา: หลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมอุตสาหการ — เชี่ยวชาญระบบควบคุมมาตรฐานคุณภาพ (QA/QC) การวิเคราะห์ข้อมูลเชิงตัวเลข และการเพิ่มประสิทธิภาพผลงาน",
-    kpi: "ประสิทธิภาพของคลิปหลังเผยแพร่ (Hook Rate, Watch Time, Engagement & Conversion) และความถูกต้องของฟอร์แมตแต่ละแพลตฟอร์มของบริษัทลูกค้า",
+      "คุณวุฒิสายวิชา: หลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมอุตสาหการ — เชี่ยวชาญการวิเคราะห์ข้อมูลเชิงสถิติ ระบบวัดผลคุณภาพ (QA/QC) และการแปลงข้อมูลหลังโพสต์เป็นฟีดแบคพัฒนาผลงาน",
+    kpi: "รายงานวิเคราะห์สถิติหลังโพสต์/หลังใช้งานครบทุกแคมเปญ (Hook Rate, Watch Time, Retention, CTR, Engagement & Conversion) พร้อมส่งมอบ Data Feedback Loop ให้ทีมปรับปรุงผลงานชุดถัดไปอย่างต่อเนื่อง",
     synergy:
-      "ทำงานคู่ขนานกับคุณอัจฉราในการตรวจผลงานบริษัทต่างๆ พร้อมส่ง Insight ข้อมูลผลลัพธ์กลับให้ทีมครีเอทีฟและทีมตัดต่อพัฒนาคลิปชุดถัดไป",
+      "ติดตามและเก็บข้อมูลผลลัพธ์จริงหลังวิดีโอถูกโพสต์หรือนำไปยิงโฆษณา แล้วสรุป Insight & Feedback ส่งกลับให้คุณอัจฉรา คุณเอกลักษณ์ คุณนฤเบศ และคุณภานุพงศ์ เพื่อยกระดับประสิทธิภาพคลิปชุดถัดไป",
   },
   ekkalak: {
     code: "DIV 02 • CREATIVE, STORYBOARD & CASTING",
@@ -57,27 +57,27 @@ const MEMBER_SPECS = {
       "คุณวุฒิสายวิชา: หลักสูตรบริหารธุรกิจบัณฑิต สาขาวิชาการตลาด — เชื่อมโยงกลยุทธ์การตลาดสู่โครงเรื่อง Storyboard และการเลือกนักแสดงที่ตรงกลุ่มเป้าหมาย",
     kpi: "Storyboard รายฉากชัดเจนครบถ้วน 100% และวางตัวประสานนัดหมายนักแสดงได้ตรงคาแรกเตอร์พร้อมเข้ากองตรงเวลาทุกโปรเจกต์",
     synergy:
-      "ส่งมอบบท Storyboard และคิวนักแสดงที่นัดหมายเรียบร้อยแล้วให้คุณนฤเบศเตรียมกำกับหน้าเซ็ต และให้คุณภานุพงศ์จัดเตรียมอุปกรณ์/สถานที่ให้พร้อม",
+      "นำ Feedback สถิติหลังโพสต์จากคุณฐานิตาและบรีฟจากคุณอัจฉรามาวางเส้นเรื่อง ส่งมอบบท Storyboard และคิวนักแสดงที่นัดหมายเรียบร้อยแล้วให้คุณนฤเบศเตรียมกำกับหลักหน้าเซ็ต และให้คุณภานุพงศ์จัดเตรียมอุปกรณ์/สถานที่ให้พร้อม",
   },
   naruebet: {
-    code: "DIV 02 • DIRECTOR & BACKUP EDITOR",
+    code: "DIV 02 • LEAD DIRECTOR & LEAD EDITOR",
     name: "คุณนฤเบศ ปริญญานันทการ",
-    role: "ผู้กำกับภาพยนตร์โฆษณาและฝ่ายตัดต่อวิดีโอสำรอง",
+    role: "ผู้กำกับหลักและฝ่ายตัดต่อวิดีโอหลัก (Lead Director & Lead Editor)",
     discipline:
-      "คุณวุฒิสายวิชา: หลักสูตรนิเทศศาสตรบัณฑิต สาขาวิชานวัตกรรมการออกแบบสื่อและการผลิตสื่อ — เชี่ยวชาญการกำกับสื่อหน้ากองและการลำดับภาพตัดต่อสำรอง",
-    kpi: "ควบคุมคุณภาพการแสดงและอารมณ์ภาพหน้าเซ็ตได้ครบทุกฉากตามเวลาออกกอง พร้อมซัพพอร์ตงานตัดต่อสำรองได้ทันทีโดยไม่เกิดคอขวดในทีม",
+      "คุณวุฒิสายวิชา: หลักสูตรนิเทศศาสตรบัณฑิต สาขาวิชานวัตกรรมการออกแบบสื่อและการผลิตสื่อ — เชี่ยวชาญการกำกับหลักหน้ากองและการตัดต่อวิดีโอหลัก เกรดสี และคุมจังหวะการเล่าเรื่องจนจบงาน",
+    kpi: "ควบคุมคุณภาพการแสดงและอารมณ์ภาพหน้าเซ็ตได้ครบทุกฉากตามเวลาออกกอง และส่งมอบงานตัดต่อหลัก (Fine Cut / Master) ที่มีคุณภาพสมบูรณ์ตรงกำหนดเวลา พร้อมเข้าตรวจก่อนโพสต์",
     synergy:
-      "กำกับหน้ากองร่วมกับคุณภานุพงศ์ (ตากล้องหลัก) คัดเทคที่ดีที่สุดส่งตัดต่อ และสลับเข้าช่วยตัดต่อสำรองเมื่อคิวตัดต่อหลักของคุณภานุพงศ์มีงานเร่งด่วนซ้อนกัน",
+      "กำกับหลักหน้ากองร่วมกับคุณภานุพงศ์ (ตากล้องหลัก) คัดเทคที่ดีที่สุดแล้วนำฟุตเทจกลับมาตัดต่อหลักจนจบสมบูรณ์ (โดยมีคุณภานุพงศ์ช่วยตัดต่อรองยามคิวงานแน่น) ก่อนส่งให้คุณอัจฉราตรวจอนุมัติก่อนโพสต์",
   },
   phanuphong: {
-    code: "DIV 02 • GEAR, LEAD CAMERA & LEAD EDITOR",
-    name: "คุณภานุพงศ์ เศษวงศ์",
-    role: "ผู้ดูแลอุปกรณ์ ถ่ายทำหลัก และตัดต่อวิดีโอหลัก",
+    code: "DIV 02 • GEAR, LEAD CAMERA & BACKUP EDITOR",
+    name: "คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ)",
+    role: "ผู้ดูแลอุปกรณ์ ถ่ายทำหลัก และฝ่ายตัดต่อวิดีโอรอง (Gear, Lead Camera & Backup Editor)",
     discipline:
-      "คุณวุฒิสายวิชา: หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ — เชี่ยวชาญระบบเทคนิคอุปกรณ์ดิจิทัล การถ่ายทำหลัก Data Workflow และซอฟต์แวร์ตัดต่อหลัก",
-    kpi: "อุปกรณ์และสถานที่พร้อมใช้งาน 100%, คุณภาพฟุตเทจภาพ-เสียงคมชัดระดับมืออาชีพ และส่งงานตัดต่อหลักตรงตามกำหนดเวลาพร้อมเข้าตรวจ QC",
+      "คุณวุฒิสายวิชา: หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ — เชี่ยวชาญระบบเทคนิคอุปกรณ์ดิจิทัล การถ่ายทำหลัก Data/Backup Workflow และซอฟต์แวร์ตัดต่อวิดีโอรอง",
+    kpi: "อุปกรณ์และสถานที่พร้อมใช้งาน 100%, คุณภาพฟุตเทจภาพ-เสียงคมชัดและสำรองไฟล์ครบถ้วน พร้อมซัพพอร์ตงานตัดต่อรองได้ทันทีโดยไม่เกิดคอขวดในทีม",
     synergy:
-      "ถ่ายทำหลักหน้ากองตามการกำกับของคุณนฤเบศ นำฟุตเทจกลับมาตัดต่อหลักจนจบสมบูรณ์ (โดยมีคุณนฤเบศช่วยตัดต่อสำรองยามคิวแน่น) ก่อนส่งให้คุณอัจฉราและคุณฐานิตาตรวจรับ",
+      "เตรียมอุปกรณ์และถ่ายทำหลักหน้ากองตามการกำกับหลักของคุณนฤเบศ จัดการโอนย้าย/สำรองฟุตเทจส่งให้คุณนฤเบศตัดต่อหลัก และสลับเข้าช่วยตัดต่อรอง (Rough Cut / คลิปย่อย / งานด่วน) เมื่อคิวตัดต่อหลักมีงานซ้อนกัน",
   },
 };
 
@@ -193,7 +193,7 @@ export default function VideoTeamStructure() {
           <li><a href="#roles">หน้าที่รายบุคคล</a></li>
           <li><a href="#work-examples">ตัวอย่างงานจริง</a></li>
           <li><a href="#workflow">ขั้นตอนการทำงาน</a></li>
-          <li><a href="#raci">ตาราง RACI</a></li>
+          <li><a href="#raci">ตาราง RACI &amp; KPI</a></li>
           <li>
             <button
               type="button"
@@ -221,8 +221,8 @@ export default function VideoTeamStructure() {
         </p>
         <p className="hero-lead">
           โครงสร้างทีมโปรดักชันระดับมืออาชีพ แบ่งความรับผิดชอบชัดเจนตั้งแต่คิดคอนเทนต์ เขียน Storyboard และวางตัวนัดหมายนักแสดง
-          ไปจนถึงการกำกับหน้าเซ็ต การดูแลอุปกรณ์ ถ่ายทำหลัก และตัดต่อหลัก/ตัดต่อสำรอง
-          พร้อมระบบตรวจรับมาตรฐานผลงานของบริษัทลูกค้าแบบ 2 มิติ (เนื้อหาแบรนด์ &amp; ประสิทธิภาพการตลาด)
+          ไปจนถึงการกำกับหลักและตัดต่อหลัก การดูแลอุปกรณ์ ถ่ายทำหลัก และตัดต่อรอง
+          พร้อมระบบควบคุมคุณภาพครบวงจร 2 ช่วงเวลา (ตรวจมาตรฐานก่อนโพสต์/ก่อนใช้งาน &amp; วิเคราะห์ข้อมูลสถิติหลังโพสต์เพื่อส่งฟีดแบคพัฒนาต่อ)
         </p>
 
         {/* Team Name Selector */}
@@ -251,12 +251,12 @@ export default function VideoTeamStructure() {
             <div className="stat-label">ระบบตัดต่อหลัก &amp; สำรองไม่สะดุด</div>
           </div>
           <div className="stat-card">
-            <div className="stat-value">05</div>
-            <div className="stat-label">ขั้นตอนส่งต่องาน (End-to-End Pipeline)</div>
+            <div className="stat-value">06</div>
+            <div className="stat-label">ขั้นตอนครบวงจร (Pre → Post Feedback)</div>
           </div>
           <div className="stat-card">
-            <div className="stat-value">2-Layer</div>
-            <div className="stat-label">ระบบตรวจรับคุณภาพ (Content &amp; Data QA)</div>
+            <div className="stat-value">Pre + Post</div>
+            <div className="stat-label">ตรวจก่อนโพสต์ &amp; วัดผลสถิติหลังโพสต์</div>
           </div>
         </div>
       </div>
@@ -270,21 +270,21 @@ export default function VideoTeamStructure() {
           <h2 className="section-title">ผังโครงสร้าง<span>สายงานทีมวิดีโอ</span></h2>
           <p className="section-desc">
             แบ่งโครงสร้างออกเป็น 2 ระดับหลัก ได้แก่
-            <strong>คณะตรวจมาตรฐานผลงานบริษัทต่างๆ (Executive QA Board)</strong> และ
-            <strong>3 สายปฏิบัติการหลัก (Pre-Production &amp; Casting / Directing &amp; Backup Edit / Gear, Filming &amp; Lead Edit)</strong>
+            <strong>ฝ่ายกำกับคุณภาพก่อนโพสต์ &amp; วิเคราะห์สถิติหลังโพสต์ (Pre-Publish QA &amp; Post-Publish Analytics)</strong> และ
+            <strong>3 สายปฏิบัติการหลัก (Pre-Production &amp; Casting / Lead Directing &amp; Lead Edit / Gear, Filming &amp; Backup Edit)</strong>
           </p>
         </div>
 
         <div className="org-diagram">
           <div className="org-tier-banner">
-            TIER 1 • EXECUTIVE QUALITY ASSURANCE &amp; CLIENT PORTFOLIO AUDIT (ฝ่ายตรวจมาตรฐานผลงานบริษัทต่างๆ)
+            TIER 1 • PRE-PUBLISH MARKETING QA &amp; POST-PUBLISH DATA ANALYTICS (ตรวจความพร้อมก่อนโพสต์ &amp; วิเคราะห์สถิติหลังใช้งานส่งฟีดแบค)
           </div>
 
           <div className="org-qa-row">
             <a href="#member-atchara" className="org-node">
               <div className="org-node-top">
-                <span className="org-node-code">QA-01 • CONTENT &amp; BRAND</span>
-                <span>Executive Review</span>
+                <span className="org-node-code">QA-01 • PRE-PUBLISH MARKETING</span>
+                <span>ก่อนโพสต์ / ก่อนใช้งาน</span>
               </div>
               <div className="org-node-media">
                 <img
@@ -296,18 +296,18 @@ export default function VideoTeamStructure() {
                 />
               </div>
               <div className="org-node-body">
-                <div className="org-node-role">Executive Content &amp; Brand QA Lead</div>
-                <div className="org-node-major">สายนิเทศศาสตร์ / การตลาดคอนเทนต์และสื่อสารแบรนด์</div>
+                <div className="org-node-role">Pre-Publish Marketing &amp; Brand QA Lead</div>
+                <div className="org-node-major">สายการตลาด / กลยุทธ์คอนเทนต์มาร์เก็ตติ้งและการสื่อสารแบรนด์</div>
                 <p className="org-node-summary">
-                  ตรวจประเมินคุณภาพเนื้อหา ภาพลักษณ์แบรนด์ และความถูกต้องของผลงานวิดีโอบริษัทต่างๆ ก่อนส่งมอบ
+                  ดูแลตรวจสอบความพร้อม คุณภาพเนื้อหา ภาพลักษณ์แบรนด์ และความถูกต้องของวิดีโอทุกชิ้นก่อนโพสต์หรือก่อนนำไปใช้งานจริง
                 </p>
               </div>
             </a>
 
             <a href="#member-thanita" className="org-node">
               <div className="org-node-top">
-                <span className="org-node-code">QA-02 • DIGITAL &amp; DATA</span>
-                <span>Performance Review</span>
+                <span className="org-node-code">QA-02 • POST-PUBLISH DATA</span>
+                <span>หลังโพสต์ / ฟีดแบคสถิติ</span>
               </div>
               <div className="org-node-media">
                 <img
@@ -319,10 +319,10 @@ export default function VideoTeamStructure() {
                 />
               </div>
               <div className="org-node-body">
-                <div className="org-node-role">Executive Commercial &amp; Data QA Lead</div>
+                <div className="org-node-role">Post-Publish Data Analytics &amp; Feedback Lead</div>
                 <div className="org-node-major">หลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมอุตสาหการ</div>
                 <p className="org-node-summary">
-                  ตรวจมาตรฐานผลงานบริษัทต่างๆ เชิงประสิทธิภาพการตลาด กลุ่มเป้าหมาย และผลลัพธ์บนแพลตฟอร์มดิจิทัล
+                  ดูแลข้อมูลและสถิติหลังการโพสต์หรือหลังนำวิดีโอไปใช้งานจริง วิเคราะห์ผลลัพธ์เชิงตัวเลขแล้วนำกลับมาฟีดแบคให้ทีมพัฒนาต่อ
                 </p>
               </div>
             </a>
@@ -362,8 +362,8 @@ export default function VideoTeamStructure() {
 
             <a href="#member-naruebet" className="org-node">
               <div className="org-node-top">
-                <span className="org-node-code">UNIT 02 • DIRECTING &amp; SUB-EDIT</span>
-                <span>Director &amp; Backup Edit</span>
+                <span className="org-node-code">UNIT 02 • LEAD DIRECTOR &amp; MAIN EDIT</span>
+                <span>Lead Director • Lead Edit</span>
               </div>
               <div className="org-node-media">
                 <img
@@ -376,23 +376,23 @@ export default function VideoTeamStructure() {
                 />
               </div>
               <div className="org-node-body">
-                <div className="org-node-role">Film Director &amp; Backup Video Editor</div>
+                <div className="org-node-role">Lead Film Director &amp; Lead Video Editor</div>
                 <div className="org-node-major">หลักสูตรนิเทศศาสตรบัณฑิต สาขาวิชานวัตกรรมการออกแบบสื่อและการผลิตสื่อ</div>
                 <p className="org-node-summary">
-                  กำกับการแสดงและควบคุมภาพรวมหน้าเซ็ตทุกฉาก พร้อมทำหน้าที่ฝ่ายตัดต่อวิดีโอสำรอง (Backup Editor)
+                  รับหน้าที่กำกับหลักหน้าเซ็ตควบคุมการแสดงและภาพรวมทุกฉาก พร้อมเป็นมือตัดต่อวิดีโอหลัก (Lead Editor) จนจบสมบูรณ์
                 </p>
               </div>
             </a>
 
             <a href="#member-phanuphong" className="org-node">
               <div className="org-node-top">
-                <span className="org-node-code">UNIT 03 • FILMING &amp; MAIN EDIT</span>
-                <span>Gear • Shoot • Lead Edit</span>
+                <span className="org-node-code">UNIT 03 • FILMING &amp; BACKUP EDIT</span>
+                <span>Gear • Shoot • Backup Edit</span>
               </div>
               <div className="org-node-media">
                 <img
                   src={imgPhanuphong}
-                  alt="คุณภานุพงศ์ เศษวงศ์"
+                  alt="คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ)"
                   width="1000"
                   height="600"
                   loading="lazy"
@@ -400,10 +400,10 @@ export default function VideoTeamStructure() {
                 />
               </div>
               <div className="org-node-body">
-                <div className="org-node-role">Gear, Lead Cinematographer &amp; Lead Editor</div>
+                <div className="org-node-role">Gear, Lead Cinematographer &amp; Backup Editor</div>
                 <div className="org-node-major">หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ</div>
                 <p className="org-node-summary">
-                  ดูแลเตรียมอุปกรณ์และสถานที่ รับผิดชอบถ่ายทำหลักหน้ากอง และเป็นมือตัดต่อวิดีโอหลัก (Lead Editor)
+                  ดูแลเตรียมอุปกรณ์และสถานที่ รับผิดชอบถ่ายทำหลักหน้ากอง จัดการไฟล์ฟุตเทจ และทำหน้าที่ฝ่ายตัดต่อวิดีโอรอง (Backup Editor)
                 </p>
               </div>
             </a>
@@ -430,8 +430,8 @@ export default function VideoTeamStructure() {
             <div className="division-heading-left">
               <span className="division-num">DIV 01</span>
               <div>
-                <h3 className="division-title">ฝ่ายกำกับมาตรฐานและตรวจสอบผลงานบริษัทต่างๆ (Executive Quality &amp; Brand Audit)</h3>
-                <p className="division-sub">กลั่นกรองคุณภาพเนื้อหา ภาพลักษณ์องค์กร และประสิทธิภาพทางการตลาดก่อนส่งมอบแก่ลูกค้าแต่ละบริษัท</p>
+                <h3 className="division-title">ฝ่ายกำกับมาตรฐานก่อนโพสต์ &amp; วิเคราะห์ข้อมูลสถิติหลังใช้งาน (Pre-Publish QA &amp; Post-Publish Analytics)</h3>
+                <p className="division-sub">แบ่งบทบาทชัดเจนระหว่างการตรวจความพร้อมก่อนโพสต์/ก่อนนำวิดีโอไปใช้งานจริง และการเก็บข้อมูลสถิติหลังโพสต์เพื่อนำกลับมาฟีดแบคพัฒนาทีม</p>
               </div>
             </div>
           </div>
@@ -448,7 +448,7 @@ export default function VideoTeamStructure() {
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="stage-badge">Executive Content QA</span>
+                <span className="stage-badge">Pre-Publish Marketing QA</span>
               </div>
               <div className="member-content">
                 <div className="member-header">
@@ -456,32 +456,32 @@ export default function VideoTeamStructure() {
                     <h4 className="member-name">คุณอัจฉรา โคตรก่ำ</h4>
                     <span className="member-nickname">Head of Content Marketing</span>
                   </div>
-                  <p className="member-video-role">หัวหน้าฝ่ายตรวจสอบคุณภาพเนื้อหาและมาตรฐานแบรนด์</p>
+                  <p className="member-video-role">หัวหน้าฝ่ายตรวจสอบความพร้อมและมาตรฐานเนื้อหาก่อนโพสต์/ก่อนใช้งาน</p>
                 </div>
 
                 <div className="discipline-box">
                   <div className="discipline-label">สายวิชา / ความเชี่ยวชาญเฉพาะทาง</div>
-                  <div className="discipline-value">นิเทศศาสตร์ • กลยุทธ์คอนเทนต์มาร์เก็ตติ้งและการสื่อสารแบรนด์ (Content &amp; Brand Communication)</div>
+                  <div className="discipline-value">การตลาด • กลยุทธ์คอนเทนต์มาร์เก็ตติ้ง การสื่อสารแบรนด์ และการตรวจความพร้อมก่อนเผยแพร่ (Marketing &amp; Pre-Publish QA)</div>
                 </div>
 
                 <div>
                   <div className="duty-section-title">ขอบเขตหน้าที่ความรับผิดชอบเชิงลึก</div>
                   <ul className="duty-list">
                     <li>
-                      <strong>ตรวจประเมินผลงานบริษัทต่างๆ ด้านเนื้อหาและแบรนด์:</strong>
-                      ตรวจทานวิดีโอทุกรูปแบบของบริษัทลูกค้าให้สื่อสารตรงตามอัตลักษณ์แบรนด์ (Brand Identity &amp; Tone of Voice) และโจทย์ธุรกิจที่ได้รับ
+                      <strong>ตรวจสอบความพร้อมก่อนโพสต์และก่อนนำวิดีโอไปใช้งานจริง (Pre-Publish Gate):</strong>
+                      กลั่นกรองวิดีโอทุกชิ้นก่อนปล่อยลงแพลตฟอร์มหรือส่งมอบบริษัทลูกค้า ให้สื่อสารตรงตามอัตลักษณ์แบรนด์ (Brand Identity &amp; Tone of Voice) และเป้าหมายทางการตลาด
                     </li>
                     <li>
-                      <strong>Script-to-Final Audit:</strong>
-                      เทียบเคียงความครบถ้วนของประเด็นสำคัญ (Key Message) ตั้งแต่โครงเรื่อง สตอรี่บอร์ด ไปจนถึงงานตัดต่อ Rough Cut และ Final Cut
+                      <strong>Script-to-Final Pre-Launch Audit:</strong>
+                      เทียบเคียงความครบถ้วนของประเด็นสำคัญ (Key Message) และจุดขายทางการตลาดตั้งแต่โครงเรื่อง สตอรี่บอร์ด ไปจนถึงงานตัดต่อ Rough Cut และ Final Cut
                     </li>
                     <li>
-                      <strong>Editorial &amp; Compliance Quality Control:</strong>
-                      ตรวจสอบความถูกต้องของภาษา วลีโฆษณา ซับไตเติล กราฟิกขึ้นจอ และข้อกำหนดทางกฎหมายโฆษณาเฉพาะกลุ่มธุรกิจ (เช่น คลินิก สุขภาพ ความงาม บริการ)
+                      <strong>Editorial, Platform &amp; Compliance Check:</strong>
+                      ตรวจสอบความถูกต้องของภาษา วลีโฆษณา ซับไตเติล กราฟิก Safe Zone แคปชันประกอบ และข้อกำหนดทางกฎหมายโฆษณาเฉพาะกลุ่มธุรกิจ (เช่น คลินิก สุขภาพ ความงาม) ก่อนกดเผยแพร่
                     </li>
                     <li>
-                      <strong>Creative Revision Feedback:</strong>
-                      สรุปรายงานข้อเสนอแนะเชิงสร้างสรรค์อย่างเป็นระบบเพื่อยกระดับความประณีตของชิ้นงานก่อนอนุมัติส่งมอบ
+                      <strong>Pre-Release Revision &amp; Sign-off:</strong>
+                      สรุปรายงานข้อแก้ไขให้ทีมตัดต่อปรับแก้จนสมบูรณ์ 100% ก่อนอนุมัตินำวิดีโอไปโพสต์หรือยิงโฆษณาจริง
                     </li>
                   </ul>
                 </div>
@@ -489,10 +489,10 @@ export default function VideoTeamStructure() {
                 <div className="deliverables-wrap">
                   <div className="deliverables-label">ผลงานส่งมอบหลัก (Key Deliverables)</div>
                   <div className="tag-row">
-                    <span className="tag">Content QA Checklist</span>
-                    <span className="tag">Brand Alignment Approval</span>
-                    <span className="tag">Copy &amp; Subtitle Audit</span>
-                    <span className="tag">Final Client Sign-off</span>
+                    <span className="tag">Pre-Publish QA Checklist</span>
+                    <span className="tag">Marketing &amp; Brand Approval</span>
+                    <span className="tag">Copy &amp; Compliance Audit</span>
+                    <span className="tag">Go-Live Sign-off</span>
                   </div>
                   <div className="card-btn-group">
                     <a href="#example-atchara" className="card-sample-link">ดูภาพประกอบ &amp; ตัวอย่างงานจริง ↓</a>
@@ -513,7 +513,7 @@ export default function VideoTeamStructure() {
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="stage-badge">Executive Performance &amp; Data QA</span>
+                <span className="stage-badge">Post-Publish Data &amp; Feedback</span>
               </div>
               <div className="member-content">
                 <div className="member-header">
@@ -521,32 +521,32 @@ export default function VideoTeamStructure() {
                     <h4 className="member-name">คุณฐานิตา กิจศิริ</h4>
                     <span className="member-nickname">Head of Digital Marketing &amp; Data</span>
                   </div>
-                  <p className="member-video-role">หัวหน้าฝ่ายตรวจมาตรฐานผลงานเชิงกลยุทธ์ดิจิทัลและข้อมูล</p>
+                  <p className="member-video-role">หัวหน้าฝ่ายวิเคราะห์ข้อมูล สถิติหลังการโพสต์ และส่งฟีดแบคพัฒนาผลงาน</p>
                 </div>
 
                 <div className="discipline-box">
                   <div className="discipline-label">สายวิชา / ความเชี่ยวชาญเฉพาะทาง</div>
-                  <div className="discipline-value">หลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมอุตสาหการ (Industrial Engineering)<br /><span className="vts-discipline-note">ประยุกต์หลักวิศวกรรมด้านระบบควบคุมคุณภาพ (Systematic QA/QC) การวิเคราะห์ข้อมูลเชิงสถิติ และการวัดประสิทธิภาพ มาตรวจมาตรฐานผลงานบริษัทต่างๆ อย่างเป็นระบบ</span></div>
+                  <div className="discipline-value">หลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมอุตสาหการ (Industrial Engineering)<br /><span className="vts-discipline-note">ประยุกต์หลักวิศวกรรมด้านการวิเคราะห์ข้อมูลเชิงสถิติ ระบบวัดผลคุณภาพ (Systematic QA/QC) และการปรับปรุงกระบวนการ มาติดตามผลลัพธ์หลังโพสต์และสรุปฟีดแบคให้ทีมอย่างเป็นระบบ</span></div>
                 </div>
 
                 <div>
                   <div className="duty-section-title">ขอบเขตหน้าที่ความรับผิดชอบเชิงลึก</div>
                   <ul className="duty-list">
                     <li>
-                      <strong>ตรวจประเมินผลงานบริษัทต่างๆ เชิงผลลัพธ์การตลาด:</strong>
-                      วิเคราะห์ศักยภาพของวิดีโอแต่ละบริษัทในมิติการดึงดูดสายตา 3 วินาทีแรก (Hook) จังหวะเล่าเรื่อง (Pacing) และจุดกระตุ้นยอดขาย (Call-to-Action)
+                      <strong>ติดตามข้อมูลและสถิติหลังการโพสต์ / หลังนำวิดีโอไปใช้งานจริง:</strong>
+                      เก็บข้อมูลประสิทธิภาพจริงจากทุกแพลตฟอร์มหลังเผยแพร่ (TikTok, Reels, YouTube, Paid Ads) ทั้ง Hook Rate 3 วินาทีแรก, Watch Time, Drop-off Point, CTR และยอด Conversion
                     </li>
                     <li>
-                      <strong>Market &amp; Competitor Portfolio Benchmark:</strong>
-                      ตรวจเปรียบเทียบคุณภาพงานวิดีโอกับมาตรฐานอุตสาหกรรมและคู่แข่งของบริษัทลูกค้า เพื่อให้งานมีความได้เปรียบทางการแข่งขัน
+                      <strong>Post-Campaign &amp; Competitor Benchmark Analysis:</strong>
+                      เปรียบเทียบตัวเลขผลลัพธ์จริงของวิดีโอบริษัทลูกค้ากับค่ามาตรฐานอุตสาหกรรม แคมเปญก่อนหน้า และคู่แข่ง เพื่อระบุจุดแข็งและจุดที่ต้องปรับปรุง
                     </li>
                     <li>
-                      <strong>Multi-Platform Specification Check:</strong>
-                      ตรวจสอบความเหมาะสมของสัดส่วนภาพ ความยาว และโครงสร้างคลิปให้สอดคล้องกับอัลกอริทึมของแต่ละช่องทาง (TikTok, Reels, YouTube, Paid Ads)
+                      <strong>Actionable Data Feedback Loop:</strong>
+                      สรุป Insight เชิงตัวเลขเป็นข้อเสนอแนะที่นำไปใช้ได้จริง ส่งฟีดแบคกลับให้ฝ่ายการตลาด (คุณอัจฉรา), ทีมคิดบท (คุณเอกลักษณ์), และทีมกำกับ/ตัดต่อ (คุณนฤเบศ &amp; คุณภานุพงศ์)
                     </li>
                     <li>
-                      <strong>Data-Driven Feedback Loop:</strong>
-                      ประเมินสถิติหลังเผยแพร่ (View Retention, CTR, Conversion) เพื่อนำข้อมูลจริงกลับมาพัฒนาโจทย์วิดีโอชุดถัดไป
+                      <strong>Continuous Optimization Tracking:</strong>
+                      ติดตามผลหลังการปรับแก้สูตรการเปิดคลิป จังหวะตัดต่อ และ CTA ในคลิปชุดถัดไป เพื่อให้ประสิทธิภาพการตลาดเติบโตต่อเนื่องทุกเดือน
                     </li>
                   </ul>
                 </div>
@@ -554,10 +554,10 @@ export default function VideoTeamStructure() {
                 <div className="deliverables-wrap">
                   <div className="deliverables-label">ผลงานส่งมอบหลัก (Key Deliverables)</div>
                   <div className="tag-row">
-                    <span className="tag">Commercial QA Scorecard</span>
-                    <span className="tag">Platform Optimization Check</span>
+                    <span className="tag">Post-Publish Analytics Report</span>
+                    <span className="tag">Retention &amp; Hook Breakdown</span>
                     <span className="tag">Competitor Benchmark</span>
-                    <span className="tag">Performance Insight Report</span>
+                    <span className="tag">Actionable Team Feedback</span>
                   </div>
                   <div className="card-btn-group">
                     <a href="#example-thanita" className="card-sample-link">ดูภาพประกอบ &amp; ตัวอย่างงานจริง ↓</a>
@@ -652,13 +652,13 @@ export default function VideoTeamStructure() {
               <div className="member-portrait-wrap">
                 <img
                   src={imgNaruebet}
-                  alt="คุณนฤเบศ ปริญญานันทการ - Head of Graphic Design"
+                  alt="คุณนฤเบศ ปริญญานันทการ - Lead Director & Lead Editor"
                   width="1000"
                   height="600"
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="stage-badge">On-Set Director • Backup Editor</span>
+                <span className="stage-badge">Lead Director • Lead Editor</span>
               </div>
               <div className="member-content">
                 <div className="member-header">
@@ -666,32 +666,32 @@ export default function VideoTeamStructure() {
                     <h4 className="member-name">คุณนฤเบศ ปริญญานันทการ</h4>
                     <span className="member-nickname">Head of Graphic Design</span>
                   </div>
-                  <p className="member-video-role">ผู้กำกับภาพยนตร์โฆษณาและฝ่ายตัดต่อวิดีโอสำรอง (Director &amp; Backup Editor)</p>
+                  <p className="member-video-role">ผู้กำกับหลักและฝ่ายตัดต่อวิดีโอหลัก (Lead Director &amp; Lead Video Editor)</p>
                 </div>
 
                 <div className="discipline-box">
                   <div className="discipline-label">สายวิชา / ความเชี่ยวชาญเฉพาะทาง</div>
-                  <div className="discipline-value">หลักสูตรนิเทศศาสตรบัณฑิต สาขาวิชานวัตกรรมการออกแบบสื่อและการผลิตสื่อ<br /><span className="vts-discipline-note">ใช้ความเชี่ยวชาญตรงสายนิเทศศาสตร์และการผลิตสื่อ กำกับการแสดง คุมองค์ประกอบภาพหน้าเซ็ต และลำดับภาพตัดต่อสำรอง</span></div>
+                  <div className="discipline-value">หลักสูตรนิเทศศาสตรบัณฑิต สาขาวิชานวัตกรรมการออกแบบสื่อและการผลิตสื่อ<br /><span className="vts-discipline-note">ใช้ความเชี่ยวชาญตรงสายนิเทศศาสตร์และการผลิตสื่อ คุมการกำกับหลักหน้ากองและเป็นมือตัดต่อวิดีโอหลัก คุมจังหวะ อารมณ์ภาพ และเกรดสีให้เป็นหนึ่งเดียวตั้งแต่หน้าเซ็ตจนจบไฟล์ Master</span></div>
                 </div>
 
                 <div>
                   <div className="duty-section-title">ขอบเขตหน้าที่ความรับผิดชอบเชิงลึก</div>
                   <ul className="duty-list">
                     <li>
-                      <strong>ตีความบทและวางแผนการกำกับ (Director's Breakdown):</strong>
+                      <strong>ตีความบทและวางแผนการกำกับหลัก (Lead Director's Breakdown):</strong>
                       ศึกษาบทและ Storyboard จากคุณเอกลักษณ์ เพื่อวางดีไซน์การแสดง จังหวะอารมณ์ และองค์ประกอบศิลป์ในแต่ละฉาก
                     </li>
                     <li>
-                      <strong>กำกับการแสดงและควบคุมหน้ากอง (On-Set Directing):</strong>
-                      บรีฟอารมณ์และจังหวะรับ-ส่งบทของนักแสดงหน้าเซ็ต กำกับบล็อกกิ้ง (Blocking) และตรวจมอนิเตอร์ร่วมกับตากล้องหลัก (คุณภานุพงศ์)
+                      <strong>กำกับการแสดงและควบคุมหน้ากอง (Lead On-Set Directing):</strong>
+                      บรีฟอารมณ์และจังหวะรับ-ส่งบทของนักแสดงหน้าเซ็ต กำกับบล็อกกิ้ง (Blocking) คัดเลือกเทคที่ดีที่สุด (Selected Takes) และตรวจมอนิเตอร์ร่วมกับตากล้องหลัก (คุณภานุพงศ์)
                     </li>
                     <li>
-                      <strong>คัดเลือกเทคและคุมความต่อเนื่อง (Continuity &amp; Take Selection):</strong>
-                      ตัดสินใจเลือกเทคที่ดีที่สุดหน้ากอง (Selected Takes) เพื่อให้ขั้นตอนตัดต่อทำงานได้รวดเร็วและตรงอารมณ์เรื่อง
+                      <strong>ตัดต่อวิดีโอหลัก (Lead Video Editor):</strong>
+                      เป็นมือตัดต่อหลักประจำทีม นำฟุตเทจที่กำกับมาลำดับภาพ (Assembly &amp; Fine Cut) คุมจังหวะการเล่าเรื่องให้ตรงวิสัยทัศน์ผู้กำกับ 100%
                     </li>
                     <li>
-                      <strong>ตัดต่อวิดีโอสำรอง (Backup Video Editor):</strong>
-                      ทำหน้าที่เป็นมือตัดต่อสำรอง ช่วยตัดต่อขึ้นโครง (Rough Cut) ตัดคลิปเสริม/งานด่วน หรือรับช่วงตัดต่อแทนเมื่อคิวตัดต่อหลักมีปริมาณงานสูง
+                      <strong>กราฟิก เกรดสี และผสมเสียงสมบูรณ์ (Motion, Color &amp; Sound Mastering):</strong>
+                      ใส่ซับไตเติล โมชันกราฟิก ปรับโทนสีภาพ (Color Grading) มิกซ์เสียงพูด/ดนตรี/ซาวด์เอฟเฟกต์ และส่งไฟล์ Master ให้คุณอัจฉราตรวจก่อนโพสต์
                     </li>
                   </ul>
                 </div>
@@ -699,10 +699,10 @@ export default function VideoTeamStructure() {
                 <div className="deliverables-wrap">
                   <div className="deliverables-label">ผลงานส่งมอบหลัก (Key Deliverables)</div>
                   <div className="tag-row">
-                    <span className="tag">On-Set Directing</span>
-                    <span className="tag">Actor Performance Coaching</span>
+                    <span className="tag">Lead On-Set Directing</span>
                     <span className="tag">Director's Selected Takes</span>
-                    <span className="tag">Backup Video Editing</span>
+                    <span className="tag">Lead Video Editing</span>
+                    <span className="tag">Color, Graphics &amp; Audio Master</span>
                   </div>
                   <div className="card-btn-group">
                     <a href="#example-naruebet" className="card-sample-link">ดูภาพประกอบ &amp; ตัวอย่างงานจริง ↓</a>
@@ -712,31 +712,31 @@ export default function VideoTeamStructure() {
               </div>
             </article>
 
-            {/* 5. คุณภานุพงศ์ */}
+            {/* 5. คุณภานุพงศ์ (เอิร์ธ) */}
             <article className="member-card" id="member-phanuphong">
               <div className="member-portrait-wrap">
                 <img
                   src={imgPhanuphong}
-                  alt="คุณภานุพงศ์ เศษวงศ์ - Graphic Designer & Media Producer"
+                  alt="คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ) - Graphic Designer & Media Producer"
                   width="1000"
                   height="600"
                   loading="lazy"
                   decoding="async"
                 />
-                <span className="stage-badge">Gear • Lead Camera • Lead Editor</span>
+                <span className="stage-badge">Gear • Lead Camera • Backup Editor</span>
               </div>
               <div className="member-content">
                 <div className="member-header">
                   <div className="member-name-row">
-                    <h4 className="member-name">คุณภานุพงศ์ เศษวงศ์</h4>
+                    <h4 className="member-name">คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ)</h4>
                     <span className="member-nickname">Graphic Designer &amp; Media Producer</span>
                   </div>
-                  <p className="member-video-role">ผู้ดูแลอุปกรณ์ ถ่ายทำหลัก และตัดต่อวิดีโอหลัก (Gear, Cinematographer &amp; Lead Editor)</p>
+                  <p className="member-video-role">ผู้ดูแลอุปกรณ์ ถ่ายทำหลัก และฝ่ายตัดต่อวิดีโอรอง (Gear, Cinematographer &amp; Backup Editor)</p>
                 </div>
 
                 <div className="discipline-box">
                   <div className="discipline-label">สายวิชา / ความเชี่ยวชาญเฉพาะทาง</div>
-                  <div className="discipline-value">หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ<br /><span className="vts-discipline-note">ประยุกต์ทักษะระบบเทคโนโลยี ฮาร์ดแวร์กล้อง-ไฟ-เสียง การจัดการไฟล์ข้อมูลฟุตเทจ ถ่ายทำดิจิทัล และซอฟต์แวร์ตัดต่อหลัก</span></div>
+                  <div className="discipline-value">หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ<br /><span className="vts-discipline-note">ประยุกต์ทักษะระบบเทคโนโลยี ฮาร์ดแวร์กล้อง-ไฟ-เสียง การจัดการไฟล์ข้อมูลฟุตเทจ (Data Workflow) ถ่ายทำดิจิทัล และซอฟต์แวร์ตัดต่อวิดีโอรอง</span></div>
                 </div>
 
                 <div>
@@ -748,15 +748,15 @@ export default function VideoTeamStructure() {
                     </li>
                     <li>
                       <strong>ถ่ายทำหลักหน้ากอง (Lead Cinematographer / Videographer):</strong>
-                      รับผิดชอบเป็นตากล้องหลัก เซ็ตอัปแสง (Lighting) จัดเฟรมภาพ เคลื่อนกล้อง และควบคุมคุณภาพเสียงบันทึกจริงในทุกซีนร่วมกับผู้กำกับ
+                      รับผิดชอบเป็นตากล้องหลัก เซ็ตอัปแสง (Lighting) จัดเฟรมภาพ เคลื่อนกล้อง และควบคุมคุณภาพเสียงบันทึกจริงในทุกซีนร่วมกับผู้กำกับหลัก (คุณนฤเบศ)
                     </li>
                     <li>
-                      <strong>ตัดต่อวิดีโอหลัก (Lead Video Editor):</strong>
-                      เป็นมือตัดต่อหลักประจำทีม นำฟุตเทจมาลำดับภาพ (Assembly &amp; Fine Cut) คุมจังหวะการเล่าเรื่องให้คมชัดและน่าติดตาม
+                      <strong>จัดการและสำรองไฟล์ฟุตเทจ (DIT &amp; Footage Backup):</strong>
+                      จัดระเบียบไฟล์วิดีโอ/เสียงต้นฉบับ สำรองข้อมูลอย่างปลอดภัย และส่งต่อไฟล์พร้อมตัดให้คุณนฤเบศ (ตัดต่อหลัก) ทันทีหลังปิดกอง
                     </li>
                     <li>
-                      <strong>กราฟิก เกรดสี และผสมเสียงสมบูรณ์ (Motion, Color &amp; Sound Mastering):</strong>
-                      ใส่ซับไตเติล โมชันกราฟิก ปรับโทนสีภาพ (Color Grading) มิกซ์เสียงพูด/ดนตรี/ซาวด์เอฟเฟกต์ และสำรองไฟล์ต้นฉบับส่งตรวจ QC
+                      <strong>ตัดต่อวิดีโอรอง (Backup Video Editor):</strong>
+                      ทำหน้าที่เป็นมือตัดต่อรอง ช่วยตัดต่อขึ้นโครง (Rough Cut) ตัดคลิปเสริม/Teaser/งานด่วน หรือรับช่วงตัดต่อเสริมเมื่อคิวตัดต่อหลักของคุณนฤเบศมีปริมาณงานสูง
                     </li>
                   </ul>
                 </div>
@@ -766,8 +766,8 @@ export default function VideoTeamStructure() {
                   <div className="tag-row">
                     <span className="tag">Gear &amp; Location Setup</span>
                     <span className="tag">4K Principal Filming</span>
-                    <span className="tag">Lead Video Editing</span>
-                    <span className="tag">Color, Graphics &amp; Audio Master</span>
+                    <span className="tag">Footage Data Backup</span>
+                    <span className="tag">Backup Video Editing</span>
                   </div>
                   <div className="card-btn-group">
                     <a href="#example-phanuphong" className="card-sample-link">ดูภาพประกอบ &amp; ตัวอย่างงานจริง ↓</a>
@@ -800,11 +800,11 @@ export default function VideoTeamStructure() {
               <button
                 type="button"
                 className="example-img-btn"
-                onClick={() => openLightbox(imgExample1, "ตัวอย่างงาน คุณอัจฉรา — หน้าจอตรวจรับคุณภาพเนื้อหาและภาพลักษณ์แบรนด์ (Brand &amp; Content QC)")}
+                onClick={() => openLightbox(imgExample1, "ตัวอย่างงาน คุณอัจฉรา — หน้าจอตรวจความพร้อมเนื้อหาและมาตรฐานแบรนด์ก่อนโพสต์ (Pre-Publish Marketing & Brand QA)")}
               >
                 <img
                   src={imgExample1}
-                  alt="ภาพประกอบตัวอย่างงานตรวจรับคุณภาพเนื้อหาและแบรนด์โดยคุณอัจฉรา"
+                  alt="ภาพประกอบตัวอย่างงานตรวจความพร้อมก่อนโพสต์และมาตรฐานแบรนด์โดยคุณอัจฉรา"
                   width="960"
                   height="540"
                   loading="lazy"
@@ -818,8 +818,8 @@ export default function VideoTeamStructure() {
                   className="example-mini-avatar"
                 />
                 <div className="example-caption-text">
-                  <strong>คุณอัจฉรา โคตรก่ำ • ตรวจผลงานบริษัทต่างๆ (ด้านเนื้อหา &amp; แบรนด์)</strong>
-                  ปักหมุดตรวจคลิปที่ตัดต่อเสร็จตามวินาที (Timecode) เช็กคำโฆษณา ซับไตเติล สีแบรนด์ และความครบถ้วนตามบรีฟก่อนกด Approved
+                  <strong>คุณอัจฉรา โคตรก่ำ • ตรวจความพร้อมก่อนโพสต์ / ก่อนนำวิดีโอไปใช้ (สายการตลาด)</strong>
+                  ปักหมุดตรวจคลิปที่ตัดต่อเสร็จตามวินาที (Timecode) เช็กจุดขายการตลาด คำโฆษณา ซับไตเติล สีแบรนด์ และความถูกต้องก่อนกดอนุมัติโพสต์จริง
                 </div>
               </div>
             </div>
@@ -827,9 +827,9 @@ export default function VideoTeamStructure() {
             <div className="example-doc">
               <div className="example-doc-header">
                 <div>
-                  <span className="example-doc-badge">SAMPLE OUTPUT 01 • CONTENT &amp; BRAND QC SHEET</span>
-                  <h3 className="example-doc-title">ตัวอย่างใบตรวจรับคุณภาพเนื้อหาวิดีโอบริษัทลูกค้า</h3>
-                  <p className="example-scenario">โจทย์จำลอง: ตรวจคลิปตัดต่อสมบูรณ์จากคุณภานุพงศ์ (หรือคุณนฤเบศ) ก่อนส่งมอบให้บริษัทลูกค้า</p>
+                  <span className="example-doc-badge">SAMPLE OUTPUT 01 • PRE-PUBLISH MARKETING &amp; BRAND QA SHEET</span>
+                  <h3 className="example-doc-title">ตัวอย่างใบตรวจรับความพร้อมก่อนโพสต์และก่อนนำวิดีโอไปใช้งานจริง</h3>
+                  <p className="example-scenario">โจทย์จำลอง: ตรวจคลิปตัดต่อสมบูรณ์จากคุณนฤเบศ (ตัดต่อหลัก) หรือคุณภานุพงศ์ (ตัดต่อรอง) ก่อนนำไปโพสต์ลงช่องทางของบริษัทลูกค้า</p>
                 </div>
               </div>
 
@@ -837,7 +837,7 @@ export default function VideoTeamStructure() {
                 <div className="sheet-row">
                   <span className="sheet-key">00:00 – 00:03</span>
                   <div className="sheet-val">
-                    <strong>ตรวจคำพาดหัวเปิดคลิป &amp; ข้อกฎหมายโฆษณา:</strong>
+                    <strong>ตรวจคำพาดหัวเปิดคลิป &amp; ข้อกฎหมายโฆษณา (ก่อนโพสต์):</strong>
                     ปรับข้อความบนจอจาก <em>“เห็นผลถาวร 100% ทันที”</em> เป็น <em>“ดูแลฟื้นฟูผิวอย่างตรงจุดโดยทีมผู้เชี่ยวชาญ”</em>
                     เพื่อไม่ให้ผิดเกณฑ์โฆษณาคลินิกและรักษาภาพลักษณ์แบรนด์หรู <span className="status-pill-ok">✓ แก้ไขผ่าน</span>
                   </div>
@@ -845,15 +845,15 @@ export default function VideoTeamStructure() {
                 <div className="sheet-row">
                   <span className="sheet-key">00:15 – 00:28</span>
                   <div className="sheet-val">
-                    <strong>ตรวจ Key Message &amp; Brand CI:</strong>
-                    บทพูดพรีเซนเตอร์กล่าวจุดเด่นบริการครบ 3 ข้อตรงตาม Brief บริษัทลูกค้า โทนสีป้ายชื่อบริการตรงค่าสีแบรนด์ (Gold &amp; Cream) <span className="status-pill-ok">✓ ตรงมาตรฐาน</span>
+                    <strong>ตรวจ Key Message การตลาด &amp; Brand CI:</strong>
+                    บทพูดพรีเซนเตอร์สื่อสารจุดขายบริการครบ 3 ข้อตรงตาม Brief การตลาดของลูกค้า โทนสีป้ายชื่อบริการตรงค่าสีแบรนด์ (Gold &amp; Cream) <span className="status-pill-ok">✓ ตรงมาตรฐาน</span>
                   </div>
                 </div>
                 <div className="sheet-row">
                   <span className="sheet-key">00:40 – 00:45</span>
                   <div className="sheet-val">
-                    <strong>ตรวจตัวสะกด Subtitle &amp; End Card:</strong>
-                    เช็กชื่อบริษัท โลโก้ เบอร์ติดต่อ และโปรโมชันท้ายคลิปสะกดถูกต้อง 100% ไม่มีคำตกหล่น → <strong>ลงนามอนุมัติส่งมอบ (Approved)</strong>
+                    <strong>ตรวจตัวสะกด Subtitle, แคปชัน &amp; End Card ก่อนเผยแพร่:</strong>
+                    เช็กชื่อบริษัท โลโก้ เบอร์ติดต่อ Safe Zone และโปรโมชันท้ายคลิปสะกดถูกต้อง 100% ไม่มีคำตกหล่น → <strong>ลงนามอนุมัติพร้อมโพสต์/ใช้งานจริง (Approved)</strong>
                   </div>
                 </div>
               </div>
@@ -866,11 +866,11 @@ export default function VideoTeamStructure() {
               <button
                 type="button"
                 className="example-img-btn"
-                onClick={() => openLightbox(imgExample2, "ตัวอย่างงาน คุณฐานิตา — ตรวจมาตรฐานคลิปเชิงการตลาดดิจิทัล Safe Zone 9:16 และกราฟข้อมูล")}
+                onClick={() => openLightbox(imgExample2, "ตัวอย่างงาน คุณฐานิตา — แดชบอร์ดวิเคราะห์ข้อมูลและสถิติหลังการโพสต์/ใช้งานจริง เพื่อสรุปฟีดแบคกลับทีม")}
               >
                 <img
                   src={imgExample2}
-                  alt="ภาพประกอบตัวอย่างงานตรวจประสิทธิภาพการตลาดและข้อมูลโดยคุณฐานิตา"
+                  alt="ภาพประกอบตัวอย่างงานวิเคราะห์ข้อมูลและสถิติหลังโพสต์โดยคุณฐานิตา"
                   width="960"
                   height="540"
                   loading="lazy"
@@ -884,8 +884,8 @@ export default function VideoTeamStructure() {
                   className="example-mini-avatar"
                 />
                 <div className="example-caption-text">
-                  <strong>คุณฐานิตา กิจศิริ • ตรวจผลงานบริษัทต่างๆ (ด้านการตลาด &amp; Data)</strong>
-                  ตรวจกรอบ 9:16 Safe Zone บนมือถือ วิเคราะห์ความแรงของ Hook 3 วินาทีแรก เทียบคู่แข่ง และเช็กจุดปิดการขาย (CTA)
+                  <strong>คุณฐานิตา กิจศิริ • วิเคราะห์ข้อมูลและสถิติหลังโพสต์ / หลังใช้งานจริง &amp; ฟีดแบคทีม</strong>
+                  เก็บตัวเลขสถิติหลังปล่อยคลิปลง TikTok / Reels / Ads วิเคราะห์กราฟคนดูหลุด (Drop-off) เทียบคู่แข่ง และสรุปฟีดแบคส่งกลับทีมเพื่อปรับปรุงคลิปรอบถัดไป
                 </div>
               </div>
             </div>
@@ -893,32 +893,32 @@ export default function VideoTeamStructure() {
             <div className="example-doc">
               <div className="example-doc-header">
                 <div>
-                  <span className="example-doc-badge">SAMPLE OUTPUT 02 • PERFORMANCE &amp; DATA QA SCORECARD</span>
-                  <h3 className="example-doc-title">ตัวอย่างใบประเมินประสิทธิภาพคลิปเพื่อยิงแอดและสร้างยอดขาย</h3>
-                  <p className="example-scenario">โจทย์จำลอง: ตรวจความพร้อมคลิปแนวตั้ง 9:16 สำหรับลง TikTok / Reels / Facebook Ads ของบริษัทลูกค้า</p>
+                  <span className="example-doc-badge">SAMPLE OUTPUT 02 • POST-PUBLISH ANALYTICS &amp; FEEDBACK REPORT</span>
+                  <h3 className="example-doc-title">ตัวอย่างรายงานสถิติหลังการโพสต์/ใช้งานจริง และข้อเสนอแนะฟีดแบคกลับทีม</h3>
+                  <p className="example-scenario">โจทย์จำลอง: สรุปผลลัพธ์จริงหลังโพสต์และยิงแอดคลิปแนวตั้ง 9:16 ครบ 7 วันบน TikTok / Reels / Facebook Ads</p>
                 </div>
               </div>
 
               <div className="sample-sheet">
                 <div className="sheet-row">
-                  <span className="sheet-key">9:16 SAFE ZONE</span>
+                  <span className="sheet-key">POST STATS</span>
                   <div className="sheet-val">
-                    <strong>ตรวจตำแหน่งกราฟิกบนหน้าจอมือถือ:</strong>
-                    จัดวางซับไตเติลให้อยู่ในกรอบปลอดภัย ไม่โดนปุ่มกดหัวใจ/คอมเมนต์ด้านขวา หรือแถบแคปชันด้านล่างของ TikTok &amp; Reels บังข้อความสำคัญ <span className="status-pill-ok">✓ ผ่านเกณฑ์</span>
+                    <strong>สถิติ Hook Rate &amp; Retention หลังโพสต์จริง (7 วัน):</strong>
+                    อัตราหยุดดู 3 วินาทีแรก (Hook Rate) อยู่ที่ <strong>42%</strong> (สูงกว่าเกณฑ์คู่แข่ง 30%) แต่พบจุดคนปัดหนี (Drop-off) ที่วินาที 00:22 ช่วงอธิบายรายละเอียดเชิงเทคนิคยาวเกินไป
                   </div>
                 </div>
                 <div className="sheet-row">
-                  <span className="sheet-key">3-SEC HOOK</span>
+                  <span className="sheet-key">CONVERSION</span>
                   <div className="sheet-val">
-                    <strong>ประเมินความน่าดึงดูด 3 วินาทีแรก &amp; Benchmark:</strong>
-                    จังหวะตัดภาพไว เปิดด้วยปัญหาที่กลุ่มเป้าหมายอินทันที คาดการณ์และวัดผล Hook Rate ได้ <strong>42%</strong> (สูงกว่าค่าเฉลี่ยคู่แข่งในธุรกิจเดียวกันที่ 30%)
+                    <strong>ผลลัพธ์การตลาด &amp; ต้นทุนต่อแชท (CTR / CPL):</strong>
+                    คลิปสร้าง CTR <strong>2.8%</strong> และต้นทุนต่อแชทลดลง <strong>18%</strong> เทียบกับคลิปรอบก่อน ยืนยันว่ากลุ่มเป้าหมายตอบสนองดีกับ CTA <em>“ทักแชทรับสิทธิ์ประเมินฟรี 20 ท่านแรก”</em> <span className="status-pill-ok">✓ ผ่านเป้า KPI</span>
                   </div>
                 </div>
                 <div className="sheet-row">
-                  <span className="sheet-key">CTA &amp; FUNNEL</span>
+                  <span className="sheet-key">TEAM FEEDBACK</span>
                   <div className="sheet-val">
-                    <strong>ตรวจจุดกระตุ้นยอดขายท้ายคลิป:</strong>
-                    วินาทีที่ 00:38 มีประโยคกระตุ้นชัดเจน <em>“ทักแชทรับสิทธิ์ประเมินฟรี 20 ท่านแรก”</em> เชื่อมตรงกับแคมเปญยิงแอดเก็บทักแชทของลูกค้า <span className="status-pill-ok">✓ พร้อมรันแอด</span>
+                    <strong>สรุปฟีดแบคส่งกลับทีมผลิตสำหรับคลิปชุดถัดไป:</strong>
+                    แจ้ง <strong>คุณอัจฉรา &amp; คุณเอกลักษณ์</strong> ให้คงโครงสร้างเปิดคลิป 3 วินาทีเดิมแต่กระชับช่วงกลางให้เหลือไม่เกิน 10 วินาที และแจ้ง <strong>คุณนฤเบศ</strong> เพิ่ม B-Roll สลับภาพทุก 2.5 วินาทีในช่วงกลางคลิป <span className="status-pill-ok">✓ ส่ง Feedback แล้ว</span>
                   </div>
                 </div>
               </div>
@@ -996,11 +996,11 @@ export default function VideoTeamStructure() {
               <button
                 type="button"
                 className="example-img-btn"
-                onClick={() => openLightbox(imgExample4, "ตัวอย่างงาน คุณนฤเบศ — จอมอนิเตอร์กำกับการแสดงหน้าเซ็ต (Director) คู่กับชุดตัดต่อวิดีโอสำรอง (Backup Edit)")}
+                onClick={() => openLightbox(imgExample4, "ตัวอย่างงาน คุณนฤเบศ — จอมอนิเตอร์กำกับหลักหน้าเซ็ต (Lead Director) คู่กับสเตชันตัดต่อวิดีโอหลัก (Lead Edit)")}
               >
                 <img
                   src={imgExample4}
-                  alt="ภาพประกอบตัวอย่างงานกำกับหน้ากองและตัดต่อวิดีโอสำรองโดยคุณนฤเบศ"
+                  alt="ภาพประกอบตัวอย่างงานกำกับหลักหน้ากองและตัดต่อวิดีโอหลักโดยคุณนฤเบศ"
                   width="960"
                   height="540"
                   loading="lazy"
@@ -1014,8 +1014,8 @@ export default function VideoTeamStructure() {
                   className="example-mini-avatar"
                 />
                 <div className="example-caption-text">
-                  <strong>คุณนฤเบศ ปริญญานันทการ • กำกับหน้ากองถ่าย &amp; ตัดต่อวิดีโอสำรอง</strong>
-                  คุมการแสดง มุมภาพ และคัดเทคหน้าเซ็ตทุกฉาก พร้อมเป็นกำลังเสริมช่วยตัดต่อสำรอง (Backup Edit) เมื่อมีงานด่วนหรืองานซ้อน
+                  <strong>คุณนฤเบศ ปริญญานันทการ • กำกับหลักหน้ากองถ่าย &amp; ตัดต่อวิดีโอหลัก</strong>
+                  คุมการแสดง มุมภาพ และคัดเทคหน้าเซ็ตทุกฉาก พร้อมนั่งแท่นมือตัดต่อวิดีโอหลัก (Lead Edit) เกรดสี ใส่กราฟิก และผสมเสียงจนจบไฟล์ Master
                 </div>
               </div>
             </div>
@@ -1023,49 +1023,49 @@ export default function VideoTeamStructure() {
             <div className="example-doc">
               <div className="example-doc-header">
                 <div>
-                  <span className="example-doc-badge">SAMPLE OUTPUT 04 • ON-SET DIRECTING &amp; BACKUP EDIT LOG</span>
-                  <h3 className="example-doc-title">ตัวอย่างบันทึกการกำกับหน้ากอง และงานตัดต่อวิดีโอสำรอง</h3>
-                  <p className="example-scenario">โจทย์จำลอง: กำกับนักแสดงหน้าเซ็ตตาม Storyboard ของคุณเอกลักษณ์ และช่วยตัดคลิปสำรองช่วงคิวงานแน่น</p>
+                  <span className="example-doc-badge">SAMPLE OUTPUT 04 • LEAD DIRECTING &amp; LEAD EDIT MASTER</span>
+                  <h3 className="example-doc-title">ตัวอย่างบันทึกการกำกับหลักหน้ากอง และงานตัดต่อวิดีโอหลัก</h3>
+                  <p className="example-scenario">โจทย์จำลอง: กำกับหลักหน้าเซ็ตตาม Storyboard ของคุณเอกลักษณ์ แล้วนำฟุตเทจกลับมาตัดต่อหลักส่งคุณอัจฉราตรวจก่อนโพสต์</p>
                 </div>
               </div>
 
               <div className="sample-sheet">
                 <div className="sheet-row">
-                  <span className="sheet-key">ON-SET DIRECT</span>
+                  <span className="sheet-key">LEAD DIRECT</span>
                   <div className="sheet-val">
-                    <strong>กำกับการแสดง &amp; บล็อกกิ้งหน้ากอง:</strong>
-                    บรีฟอินเนอร์และจังหวะพูดให้นักแสดงดูเป็นธรรมชาติ กำหนดจังหวะเดินเข้าเฟรมให้สอดคล้องกับการเคลื่อนกล้องของคุณภานุพงศ์
+                    <strong>กำกับการแสดง &amp; บล็อกกิ้งหลักหน้ากอง:</strong>
+                    บรีฟอินเนอร์และจังหวะพูดให้นักแสดงดูเป็นธรรมชาติ กำหนดจังหวะเดินเข้าเฟรมให้สอดคล้องกับการเคลื่อนกล้องของคุณภานุพงศ์ (เอิร์ธ)
                   </div>
                 </div>
                 <div className="sheet-row">
                   <span className="sheet-key">TAKE SELECT</span>
                   <div className="sheet-val">
                     <strong>เช็กมอนิเตอร์ &amp; เคาะเทคที่ดีที่สุด:</strong>
-                    ตรวจอารมณ์ภาพและเสียงหน้ามอนิเตอร์ จดล็อกเทคที่ผ่านทันที (เช่น <code>Scene 2 — Take 3 OK!</code>) ลดเวลาค้นหาไฟล์ตอนตัดต่อ
+                    ตรวจอารมณ์ภาพและเสียงหน้ามอนิเตอร์ จดล็อกเทคที่ผ่านทันที (เช่น <code>Scene 2 — Take 3 OK!</code>) เพื่อนำเข้าสู่ไทม์ไลน์ตัดต่อหลักได้แม่นยำ
                   </div>
                 </div>
                 <div className="sheet-row">
-                  <span className="sheet-key">BACKUP EDIT</span>
+                  <span className="sheet-key">LEAD EDITING</span>
                   <div className="sheet-val">
-                    <strong>งานตัดต่อวิดีโอสำรอง (Sub / Backup Editor):</strong>
-                    เมื่อคิวตัดต่อหลักของคุณภานุพงศ์มีหลายโปรเจกต์ชนกัน คุณนฤเบศรับหน้าที่ขึ้นโครง Rough Cut หรือตัดคลิปย่อย Teaser 15 วินาทีเสริมทันที ไม่ให้งานส่งลูกค้าล่าช้า <span className="status-pill-ok">✓ พร้อมซัพพอร์ต</span>
+                    <strong>ตัดต่อวิดีโอหลัก (Lead Post-Production):</strong>
+                    เรียงลำดับภาพตามเทคที่เลือก ตัดจังหวะกระชับ ใส่ซับไตเติล/โมชันกราฟิก เกรดสีโทนพรีเมียม ผสมเสียงดนตรีและเอฟเฟกต์ ส่งไฟล์ Master ให้คุณอัจฉราตรวจก่อนโพสต์ <span className="status-pill-ok">✓ Master Ready</span>
                   </div>
                 </div>
               </div>
             </div>
           </article>
 
-          {/* EXAMPLE 5: คุณภานุพงศ์ */}
+          {/* EXAMPLE 5: คุณภานุพงศ์ (เอิร์ธ) */}
           <article className="example-card" id="example-phanuphong">
             <div className="example-visual">
               <button
                 type="button"
                 className="example-img-btn"
-                onClick={() => openLightbox(imgExample5, "ตัวอย่างงาน คุณภานุพงศ์ — ชุดอุปกรณ์และกล้องถ่ายทำหลัก (Camera &amp; Gear) คู่กับสเตชันตัดต่อและเกรดสีหลัก (Lead Edit &amp; Color)")}
+                onClick={() => openLightbox(imgExample5, "ตัวอย่างงาน คุณภานุพงศ์ (เอิร์ธ) — ชุดอุปกรณ์และกล้องถ่ายทำหลัก (Camera & Gear) คู่กับงานตัดต่อรอง (Backup Edit)")}
               >
                 <img
                   src={imgExample5}
-                  alt="ภาพประกอบตัวอย่างงานเตรียมอุปกรณ์ ถ่ายทำหลัก และตัดต่อหลักโดยคุณภานุพงศ์"
+                  alt="ภาพประกอบตัวอย่างงานเตรียมอุปกรณ์ ถ่ายทำหลัก และตัดต่อรองโดยคุณภานุพงศ์ (เอิร์ธ)"
                   width="960"
                   height="540"
                   loading="lazy"
@@ -1075,12 +1075,12 @@ export default function VideoTeamStructure() {
               <div className="example-caption-box">
                 <img
                   src={imgPhanuphong}
-                  alt="คุณภานุพงศ์ เศษวงศ์"
+                  alt="คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ)"
                   className="example-mini-avatar"
                 />
                 <div className="example-caption-text">
-                  <strong>คุณภานุพงศ์ เศษวงศ์ • เตรียมอุปกรณ์ ถ่ายทำหลัก &amp; ตัดต่อวิดีโอหลัก</strong>
-                  ดูแลครบตั้งแต่จัดเซ็ตอุปกรณ์กล้อง-ไฟ-เสียง ถ่ายทำหลักหน้าเซ็ต ไปจนถึงนั่งแท่นตัดต่อหลัก เกรดสี ใส่กราฟิกและซาวด์จนจบงาน
+                  <strong>คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ) • เตรียมอุปกรณ์ ถ่ายทำหลัก &amp; ตัดต่อวิดีโอรอง</strong>
+                  ดูแลจัดเซ็ตอุปกรณ์กล้อง-ไฟ-เสียง ถ่ายทำหลักหน้าเซ็ต สำรองฟุตเทจ และทำหน้าที่มือตัดต่อรอง (Backup Edit) ซัพพอร์ตงานด่วน/คลิปเสริมเมื่อคิวตัดต่อหลักแน่น
                 </div>
               </div>
             </div>
@@ -1088,9 +1088,9 @@ export default function VideoTeamStructure() {
             <div className="example-doc">
               <div className="example-doc-header">
                 <div>
-                  <span className="example-doc-badge">SAMPLE OUTPUT 05 • GEAR, PRINCIPAL SHOOT &amp; LEAD EDIT MASTER</span>
-                  <h3 className="example-doc-title">ตัวอย่างงานเตรียมอุปกรณ์ ถ่ายทำหลัก และตัดต่อสมบูรณ์หลัก</h3>
-                  <p className="example-scenario">โจทย์จำลอง: เซ็ตอุปกรณ์ออกกอง ถ่ายทำฟุตเทจ 4K ทุกซีน และนำกลับมาตัดต่อหลักส่งห้อง QC</p>
+                  <span className="example-doc-badge">SAMPLE OUTPUT 05 • GEAR, PRINCIPAL SHOOT &amp; BACKUP EDIT LOG</span>
+                  <h3 className="example-doc-title">ตัวอย่างงานเตรียมอุปกรณ์ ถ่ายทำหลัก และงานตัดต่อวิดีโอรอง</h3>
+                  <p className="example-scenario">โจทย์จำลอง: เซ็ตอุปกรณ์ออกกอง ถ่ายทำฟุตเทจ 4K ทุกซีน โอนไฟล์ส่งตัดต่อหลัก และช่วยตัดต่อรองช่วงคิวงานแน่น</p>
                 </div>
               </div>
 
@@ -1105,15 +1105,15 @@ export default function VideoTeamStructure() {
                 <div className="sheet-row">
                   <span className="sheet-key">MAIN SHOOTING</span>
                   <div className="sheet-val">
-                    <strong>ถ่ายทำหลักหน้ากอง (Lead Cinematographer):</strong>
-                    เป็นตากล้องหลักถ่ายทำทุกฉาก คุมแสง มุมกล้อง การเคลื่อนกล้อง Pan / Dolly In และเช็กคลื่นเสียงพูดคมชัดไร้เสียงรบกวนร่วมกับผู้กำกับ (คุณนฤเบศ)
+                    <strong>ถ่ายทำหลักหน้ากอง &amp; สำรองข้อมูล (Lead Camera &amp; DIT):</strong>
+                    เป็นตากล้องหลักถ่ายทำทุกฉาก คุมแสง มุมกล้อง การเคลื่อนกล้อง Pan / Dolly In เช็กคลื่นเสียงพูดคมชัดร่วมกับผู้กำกับหลัก (คุณนฤเบศ) และสำรองฟุตเทจส่งต่อครบถ้วน
                   </div>
                 </div>
                 <div className="sheet-row">
-                  <span className="sheet-key">LEAD EDITING</span>
+                  <span className="sheet-key">BACKUP EDIT</span>
                   <div className="sheet-val">
-                    <strong>ตัดต่อวิดีโอหลัก (Lead Post-Production):</strong>
-                    เรียงลำดับภาพตามเทคที่เลือก ตัดจังหวะกระชับ ใส่ซับไตเติล/โมชันกราฟิก เกรดสีโทนพรีเมียม ผสมเสียงดนตรีและเอฟเฟกต์ ส่งไฟล์ Master เข้าตรวจ QC <span className="status-pill-ok">✓ Master Ready</span>
+                    <strong>งานตัดต่อวิดีโอรอง (Sub / Backup Editor):</strong>
+                    เมื่อคิวตัดต่อหลักของคุณนฤเบศมีหลายโปรเจกต์ชนกัน คุณเอิร์ธรับหน้าที่ขึ้นโครง Rough Cut หรือตัดคลิปย่อย Teaser 15 วินาทีเสริมทันที ไม่ให้งานส่งลูกค้าล่าช้า <span className="status-pill-ok">✓ พร้อมซัพพอร์ต</span>
                   </div>
                 </div>
               </div>
@@ -1130,7 +1130,7 @@ export default function VideoTeamStructure() {
           <div className="eyebrow">END-TO-END PRODUCTION PIPELINE</div>
           <h2 className="section-title">ลำดับขั้นตอน<span>การส่งต่องานในทีม</span></h2>
           <p className="section-desc">
-            กระบวนการทำงานมาตรฐาน 5 ขั้นตอน ตั้งแต่คิดเรื่องและนัดนักแสดง ไปจนถึงออกกอง ตัดต่อหลัก/สำรอง และตรวจรับคุณภาพก่อนส่งลูกค้า
+            กระบวนการทำงานมาตรฐานครบวงจร 6 ขั้นตอน ตั้งแต่คิดเรื่องและนัดนักแสดง ออกกอง ตัดต่อหลัก/รอง ตรวจความพร้อมก่อนโพสต์ ไปจนถึงวัดผลสถิติหลังโพสต์แล้วส่งฟีดแบคกลับมาพัฒนาคลิปรอบถัดไป
           </p>
         </div>
 
@@ -1140,57 +1140,66 @@ export default function VideoTeamStructure() {
             <h3 className="step-title">คิดคอนเทนต์ เส้นเรื่อง &amp; Storyboard</h3>
             <div className="step-owner">ผู้รับผิดชอบหลัก: คุณเอกลักษณ์</div>
             <p className="step-detail">
-              รับโจทย์แบรนด์ พัฒนาไอเดีย วางโครงเรื่อง เส้นเรื่อง และวาด Storyboard แยกรายฉากระบุมุมกล้องครบถ้วน
+              รับโจทย์การตลาด (จากคุณอัจฉรา) และ Insight สถิติรอบก่อน (จากคุณฐานิตา) มาพัฒนาเส้นเรื่องและวาด Storyboard แยกรายฉากครบถ้วน
             </p>
           </div>
 
           <div className="workflow-step">
             <div className="step-number"><span>STEP 02</span><span>→</span></div>
             <h3 className="step-title">วางตัวนัดนักแสดง &amp; เตรียมอุปกรณ์</h3>
-            <div className="step-owner">คุณเอกลักษณ์ &amp; คุณภานุพงศ์</div>
+            <div className="step-owner">คุณเอกลักษณ์ &amp; คุณภานุพงศ์ (เอิร์ธ)</div>
             <p className="step-detail">
-              <strong>คุณเอกลักษณ์</strong> วางตัว ประสานคนมาแสดงและนัดหมายคิว ควบคู่กับ <strong>คุณภานุพงศ์</strong> เตรียมอุปกรณ์ทั้งหมดและประสานสถานที่
+              <strong>คุณเอกลักษณ์</strong> วางตัว ประสานคนมาแสดงและนัดหมายคิว ควบคู่กับ <strong>คุณภานุพงศ์ (เอิร์ธ)</strong> เตรียมอุปกรณ์ทั้งหมดและประสานสถานที่
             </p>
           </div>
 
           <div className="workflow-step">
             <div className="step-number"><span>STEP 03</span><span>→</span></div>
-            <h3 className="step-title">กำกับหน้ากอง &amp; ถ่ายทำหลัก</h3>
-            <div className="step-owner">คุณนฤเบศ &amp; คุณภานุพงศ์</div>
+            <h3 className="step-title">กำกับหลักหน้ากอง &amp; ถ่ายทำหลัก</h3>
+            <div className="step-owner">คุณนฤเบศ &amp; คุณภานุพงศ์ (เอิร์ธ)</div>
             <p className="step-detail">
-              <strong>คุณนฤเบศ</strong> กำกับการแสดง บล็อกกิ้ง และคัดเทค โดยมี <strong>คุณภานุพงศ์</strong> เป็นตากล้องถ่ายทำหลัก จัดไฟ และคุมระบบเสียง
+              <strong>คุณนฤเบศ</strong> กำกับหลักหน้าเซ็ต คุมการแสดงและคัดเทค โดยมี <strong>คุณภานุพงศ์ (เอิร์ธ)</strong> เป็นตากล้องถ่ายทำหลัก จัดไฟ คุมเสียง และสำรองฟุตเทจ
             </p>
           </div>
 
           <div className="workflow-step">
             <div className="step-number"><span>STEP 04</span><span>→</span></div>
-            <h3 className="step-title">ตัดต่อวิดีโอหลัก (&amp; ตัดต่อสำรอง)</h3>
-            <div className="step-owner">หลัก: คุณภานุพงศ์ | สำรอง: คุณนฤเบศ</div>
+            <h3 className="step-title">ตัดต่อวิดีโอหลัก (&amp; ตัดต่อรอง)</h3>
+            <div className="step-owner">หลัก: คุณนฤเบศ | รอง: คุณภานุพงศ์ (เอิร์ธ)</div>
             <p className="step-detail">
-              <strong>คุณภานุพงศ์</strong> ตัดต่อหลัก เกรดสี ใส่กราฟิก/ซับ/เสียง โดยมี <strong>คุณนฤเบศ</strong> เป็นมือตัดต่อสำรองช่วยซัพพอร์ตยามคิวงานแน่น
+              <strong>คุณนฤเบศ</strong> ตัดต่อหลัก เกรดสี ใส่กราฟิก/ซับ/เสียงจนจบไฟล์ Master โดยมี <strong>คุณภานุพงศ์ (เอิร์ธ)</strong> เป็นมือตัดต่อรองช่วยซัพพอร์ตยามคิวงานแน่น
             </p>
           </div>
 
           <div className="workflow-step">
-            <div className="step-number"><span>STEP 05</span><span>✓</span></div>
-            <h3 className="step-title">ตรวจผลงานบริษัทต่างๆ &amp; อนุมัติ</h3>
-            <div className="step-owner">คุณอัจฉรา &amp; คุณฐานิตา</div>
+            <div className="step-number"><span>STEP 05</span><span>→</span></div>
+            <h3 className="step-title">ตรวจความพร้อมก่อนโพสต์ / ก่อนใช้งาน</h3>
+            <div className="step-owner">ผู้รับผิดชอบหลัก: คุณอัจฉรา (การตลาด)</div>
             <p className="step-detail">
-              ตรวจมาตรฐานผลงานแต่ละบริษัททั้งด้านความถูกต้องของเนื้อหา/ภาพลักษณ์แบรนด์ และประสิทธิภาพการตลาดดิจิทัลก่อนส่งมอบจริง
+              <strong>คุณอัจฉรา</strong> ตรวจคุณภาพเนื้อหา Key Message การตลาด ภาพลักษณ์แบรนด์ ซับไตเติล และข้อกฎหมายโฆษณา ก่อนอนุมัตินำวิดีโอไปโพสต์หรือใช้งานจริง
+            </p>
+          </div>
+
+          <div className="workflow-step">
+            <div className="step-number"><span>STEP 06</span><span>↺</span></div>
+            <h3 className="step-title">เก็บข้อมูลสถิติหลังโพสต์ &amp; ส่งฟีดแบค</h3>
+            <div className="step-owner">ผู้รับผิดชอบหลัก: คุณฐานิตา (Data)</div>
+            <p className="step-detail">
+              <strong>คุณฐานิตา</strong> ติดตามข้อมูลและสถิติจริงหลังการโพสต์/ใช้งาน (Hook, Retention, CTR, Conversion) แล้วสรุปฟีดแบคส่งกลับให้ทั้งทีมพัฒนาคลิปชุดถัดไป
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    {/* SECTION 4: RACI MATRIX */}
+    {/* SECTION 4: RACI MATRIX & KPI SUMMARY TABLE */}
     <section id="raci">
       <div className="container">
         <div className="section-header">
-          <div className="eyebrow">GOVERNANCE &amp; ACCOUNTABILITY</div>
-          <h2 className="section-title">ตารางสัดส่วนความรับผิดชอบ <span>(RACI Matrix)</span></h2>
+          <div className="eyebrow">GOVERNANCE, ACCOUNTABILITY &amp; KPIs</div>
+          <h2 className="section-title">ตารางสัดส่วนความรับผิดชอบ <span>(RACI) &amp; ตาราง KPI</span></h2>
           <p className="section-desc">
-            กำหนดเจ้าภาพหลัก ผู้สนับสนุนสำรอง และผู้อนุมัติในทุกขั้นตอนอย่างชัดเจน ไม่เกิดงานตกหล่นหรือซ้ำซ้อน
+            กำหนดเจ้าภาพหลัก ผู้สนับสนุนสำรอง ผู้อนุมัติก่อนโพสต์ ผู้วิเคราะห์สถิติหลังโพสต์ และตัวชี้วัดผลงาน (KPI) ของแต่ละตำแหน่งอย่างชัดเจน
           </p>
         </div>
 
@@ -1200,11 +1209,11 @@ export default function VideoTeamStructure() {
               <thead>
                 <tr>
                   <th scope="col">ภารกิจหลักในกระบวนการผลิตวิดีโอ</th>
-                  <th scope="col" className="center">คุณอัจฉรา<br /><small>(Content QA)</small></th>
-                  <th scope="col" className="center">คุณฐานิตา<br /><small>(Data/Market QA)</small></th>
+                  <th scope="col" className="center">คุณอัจฉรา<br /><small>(Pre-Publish / การตลาด)</small></th>
+                  <th scope="col" className="center">คุณฐานิตา<br /><small>(Post-Publish / Data)</small></th>
                   <th scope="col" className="center">คุณเอกลักษณ์<br /><small>(Story &amp; Casting)</small></th>
-                  <th scope="col" className="center">คุณนฤเบศ<br /><small>(Director &amp; Sub-Edit)</small></th>
-                  <th scope="col" className="center">คุณภานุพงศ์<br /><small>(Gear, Shoot &amp; Main Edit)</small></th>
+                  <th scope="col" className="center">คุณนฤเบศ<br /><small>(กำกับหลัก &amp; ตัดต่อหลัก)</small></th>
+                  <th scope="col" className="center">คุณภานุพงศ์ (เอิร์ธ)<br /><small>(อุปกรณ์ ถ่ายหลัก &amp; ตัดต่อรอง)</small></th>
                 </tr>
               </thead>
               <tbody>
@@ -1225,7 +1234,7 @@ export default function VideoTeamStructure() {
                   <td className="center"><span className="raci-i">I</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">3. เตรียมอุปกรณ์ทั้งหมด ประสานงานสถานที่ และถ่ายทำหลักหน้ากอง</th>
+                  <th scope="row">3. เตรียมอุปกรณ์ทั้งหมด ประสานงานสถานที่ ถ่ายทำหลัก และสำรองฟุตเทจ</th>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
@@ -1233,7 +1242,7 @@ export default function VideoTeamStructure() {
                   <td className="center"><span className="raci-badge raci-r">R</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">4. กำกับการแสดง ควบคุมภาพรวมหน้าเซ็ต และคัดเลือกเทค (Directing)</th>
+                  <th scope="row">4. กำกับหลักหน้ากอง ควบคุมการแสดง และคัดเลือกเทค (Lead Directing)</th>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-badge raci-c">C</span></td>
@@ -1241,30 +1250,97 @@ export default function VideoTeamStructure() {
                   <td className="center"><span className="raci-badge raci-c">C</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">5. ตัดต่อวิดีโอ เกรดสี ใส่กราฟิก/ซับไตเติล (หลัก / สำรอง)</th>
+                  <th scope="row">5. ตัดต่อวิดีโอ เกรดสี ใส่กราฟิก/ซับไตเติล (หลัก / รอง)</th>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
-                  <td className="center"><span className="raci-badge raci-b" title="ตัดต่อสำรอง (Backup)">R2</span></td>
                   <td className="center"><span className="raci-badge raci-r" title="ตัดต่อหลัก (Primary)">R1</span></td>
+                  <td className="center"><span className="raci-badge raci-b" title="ตัดต่อรอง (Backup)">R2</span></td>
                 </tr>
                 <tr>
-                  <th scope="row">6. ตรวจผลงานบริษัทต่างๆ และอนุมัติคุณภาพก่อนส่งมอบ (Client Portfolio QA)</th>
-                  <td className="center"><span className="raci-badge raci-r">R</span></td>
-                  <td className="center"><span className="raci-badge raci-r">R</span></td>
+                  <th scope="row">6. ตรวจความพร้อม คุณภาพเนื้อหา และอนุมัติก่อนโพสต์/ก่อนนำวิดีโอไปใช้ (Pre-Publish QA)</th>
+                  <td className="center"><span className="raci-badge raci-r">R/A</span></td>
+                  <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-i">I</span></td>
                   <td className="center"><span className="raci-badge raci-c">C</span></td>
                   <td className="center"><span className="raci-badge raci-c">C</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">7. ติดตามข้อมูล-สถิติหลังโพสต์/หลังใช้งานจริง และสรุปฟีดแบคกลับทีม (Post-Publish Data &amp; Feedback)</th>
+                  <td className="center"><span className="raci-badge raci-c">C</span></td>
+                  <td className="center"><span className="raci-badge raci-r">R/A</span></td>
+                  <td className="center"><span className="raci-badge raci-c">C</span></td>
+                  <td className="center"><span className="raci-badge raci-c">C</span></td>
+                  <td className="center"><span className="raci-i">I</span></td>
                 </tr>
               </tbody>
             </table>
           </div>
           <div className="raci-legend">
             <span><strong>R / R1 (Responsible)</strong> = ผู้รับผิดชอบปฏิบัติหลัก</span>
-            <span><strong>R2 (Backup Responsible)</strong> = ผู้รับผิดชอบสำรอง (ตัดต่อสำรอง)</span>
+            <span><strong>R2 (Backup Responsible)</strong> = ผู้รับผิดชอบรอง (ตัดต่อรอง)</span>
             <span><strong>A (Accountable)</strong> = ผู้อนุมัติกำกับดูแล</span>
-            <span><strong>C (Consulted)</strong> = ผู้ร่วมประสานงาน</span>
+            <span><strong>C (Consulted)</strong> = ผู้ร่วมประสานงาน / รับฟีดแบคปรับปรุง</span>
             <span><strong>I (Informed)</strong> = ผู้รับทราบข้อมูล</span>
+          </div>
+        </div>
+
+        {/* KPI SUMMARY TABLE */}
+        <div className="kpi-table-wrap" id="kpi-table">
+          <h3 className="kpi-table-heading">
+            <span>KPI MATRIX</span> • ตารางสรุปตัวชี้วัดความสำเร็จรายตำแหน่ง (Key Performance Indicators)
+          </h3>
+          <div className="table-card">
+            <div className="table-scroll">
+              <table className="raci-table">
+                <thead>
+                  <tr>
+                    <th scope="col">ผู้รับผิดชอบ</th>
+                    <th scope="col">บทบาทหลักในทีมวิดีโอ</th>
+                    <th scope="col">ช่วงเวลารับผิดชอบ</th>
+                    <th scope="col">ตัวชี้วัดความสำเร็จ (KPIs หลัก)</th>
+                    <th scope="col" className="center">เป้าหมายมาตรฐาน</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">คุณอัจฉรา โคตรก่ำ<br /><small style={{ color: "var(--text-muted)", fontWeight: 400 }}>สายการตลาด</small></th>
+                    <td>ตรวจมาตรฐานเนื้อหา แบรนด์ และความพร้อมก่อนโพสต์/ก่อนใช้งาน</td>
+                    <td>ก่อนโพสต์ / ก่อนใช้งาน (Pre-Publish)</td>
+                    <td>ความถูกต้องของ Key Message, Brand Voice, ข้อกฎหมายโฆษณา และลดอัตราการแก้ไขซ้ำจากลูกค้า</td>
+                    <td className="center"><span className="kpi-target-pill">QC ผ่าน 100% ก่อนโพสต์</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">คุณฐานิตา กิจศิริ<br /><small style={{ color: "var(--text-muted)", fontWeight: 400 }}>วิศวกรรมอุตสาหการ / Data</small></th>
+                    <td>วิเคราะห์ข้อมูล-สถิติหลังโพสต์/หลังใช้งาน และสรุปฟีดแบคพัฒนาทีม</td>
+                    <td>หลังโพสต์ / หลังใช้งาน (Post-Publish)</td>
+                    <td>รายงานสถิติครบทุกแคมเปญ (Hook Rate, Watch Time, CTR, Conversion) พร้อมส่ง Data Feedback Loop ให้ทีม</td>
+                    <td className="center"><span className="kpi-target-pill">Report + Feedback 100%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">คุณเอกลักษณ์ กันยวม<br /><small style={{ color: "var(--text-muted)", fontWeight: 400 }}>สายการตลาด</small></th>
+                    <td>คิดคอนเทนต์ เขียน Storyboard รายฉาก วางตัวและนัดหมายนักแสดง</td>
+                    <td>ต้นน้ำก่อนออกกอง (Pre-Production)</td>
+                    <td>ความครบถ้วนของ Storyboard รายฉาก และความตรงต่อเวลา/ตรงคาแรกเตอร์ของนักแสดงที่นัดหมาย</td>
+                    <td className="center"><span className="kpi-target-pill">พร้อมถ่ายตรงเวลา 100%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">คุณนฤเบศ ปริญญานันทการ<br /><small style={{ color: "var(--text-muted)", fontWeight: 400 }}>นิเทศศาสตร์ / ผลิตสื่อ</small></th>
+                    <td><strong>ผู้กำกับหลัก</strong>หน้ากองถ่าย &amp; <strong>ฝ่ายตัดต่อวิดีโอหลัก</strong></td>
+                    <td>หน้ากอง + ตัดต่อหลัก (Production &amp; Lead Edit)</td>
+                    <td>คุมการแสดงและอารมณ์ภาพหน้าเซ็ตครบทุกฉากตามแผน และส่งมอบไฟล์ตัดต่อหลัก (Master) ตรงกำหนดพร้อมตรวจก่อนโพสต์</td>
+                    <td className="center"><span className="kpi-target-pill">On-Time Master ≥ 95%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">คุณภานุพงศ์ เศษวงศ์ (เอิร์ธ)<br /><small style={{ color: "var(--text-muted)", fontWeight: 400 }}>เทคโนโลยีสารสนเทศ</small></th>
+                    <td>เตรียมอุปกรณ์ <strong>ถ่ายทำหลัก</strong>หน้ากอง &amp; <strong>ฝ่ายตัดต่อวิดีโอรอง</strong></td>
+                    <td>หน้ากอง + ซัพพอร์ตตัดต่อรอง (Shoot &amp; Backup Edit)</td>
+                    <td>อุปกรณ์/สถานที่พร้อมใช้งาน 100%, ฟุตเทจภาพ-เสียงคมชัด สำรองไฟล์ครบ และซัพพอร์ตตัดต่อรองได้ทันทีเมื่อคิวหลักแน่น</td>
+                    <td className="center"><span className="kpi-target-pill">Zero Gear / Queue Delay</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
