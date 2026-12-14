@@ -1,6 +1,7 @@
 import { useRef, useState, useEffect } from "react";
 import num1 from "../assets/img/profile/06.webp";
 import num2 from "../assets/img/profile/01.webp";
+import num3 from "../assets/img/profile/07.webp";
 import num4 from "../assets/img/profile/03.webp";
 import num5 from "../assets/img/profile/02.webp";
 import num6 from "../assets/img/profile/09.webp";
@@ -16,6 +17,7 @@ const teamMembers = [
     position: "Manager Develop Ai",
   },
   { name: "คุณก้อง ธิติ ทรัพธนาธร", img: num2, position: "Manager Develop Ai" },
+  { name: "คุณมาย อัจฉรา โคตรก่ำ", img: num3, position: "Manager Develop Ai" },
   { name: "คุณฐานิตา กิจศิริ", img: num4, position: "Manager Develop Ai" },
   {
     name: "คุณน๊อต นฤเบศปริญญานันทการ",
